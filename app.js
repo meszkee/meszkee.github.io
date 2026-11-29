@@ -735,25 +735,67 @@
 
   function initHeroParallax() {
     const stage = document.getElementById('hero-phones');
-    if (!stage || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!stage) return;
+    const cards = Array.from(stage.querySelectorAll('.phone-card[data-slot]'));
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let timer = null;
 
-    stage.addEventListener('pointermove', (e) => {
-      if (e.pointerType !== 'mouse') return;
-      const r = stage.getBoundingClientRect();
-      const nx = (e.clientX - r.left) / r.width - 0.5;
-      const ny = (e.clientY - r.top) / r.height - 0.5;
-      stage.style.setProperty('--px', `${(nx * 14).toFixed(1)}px`);
-      stage.style.setProperty('--py', `${(ny * 10).toFixed(1)}px`);
-    });
+    if (!reduced) {
+      stage.addEventListener('pointermove', (e) => {
+        if (e.pointerType !== 'mouse') return;
+        const r = stage.getBoundingClientRect();
+        const nx = (e.clientX - r.left) / r.width - 0.5;
+        const ny = (e.clientY - r.top) / r.height - 0.5;
+        stage.style.setProperty('--px', `${Math.round(nx * 14)}px`);
+        stage.style.setProperty('--py', `${Math.round(ny * 10)}px`);
+      });
 
-    stage.addEventListener('pointerleave', () => {
-      stage.style.setProperty('--px', '0px');
-      stage.style.setProperty('--py', '0px');
-    });
+      stage.addEventListener('pointerleave', () => {
+        stage.style.setProperty('--px', '0px');
+        stage.style.setProperty('--py', '0px');
+      });
+    }
 
-    // Clicking any of the 3 fanned hero phones swaps/jumps cleanly to that screen in #screens or #venues
-    stage.querySelectorAll('[data-hero-swap]').forEach((btn) => {
+    // Rotate 3 slots: center -> left, left -> right, right -> center
+    function rotateStep(reverse) {
+      cards.forEach((card) => {
+        const cur = card.getAttribute('data-slot');
+        const next = reverse
+          ? (cur === 'left' ? 'center' : cur === 'center' ? 'right' : 'left')
+          : (cur === 'center' ? 'left' : cur === 'left' ? 'right' : 'center');
+        card.setAttribute('data-slot', next);
+      });
+    }
+
+    function startTimer() {
+      if (reduced) return;
+      clearInterval(timer);
+      timer = setInterval(() => rotateStep(false), 3800);
+    }
+
+    function stopTimer() {
+      clearInterval(timer);
+      timer = null;
+    }
+
+    stage.addEventListener('pointerenter', stopTimer);
+    stage.addEventListener('pointerleave', startTimer);
+    stage.addEventListener('focusin', stopTimer);
+    stage.addEventListener('focusout', startTimer);
+
+    cards.forEach((btn) => {
       btn.addEventListener('click', () => {
+        const slot = btn.getAttribute('data-slot');
+        if (slot === 'right') {
+          rotateStep(false);
+          startTimer();
+          return;
+        }
+        if (slot === 'left') {
+          rotateStep(true);
+          startTimer();
+          return;
+        }
         const key = btn.getAttribute('data-hero-swap');
         if (key === 'scenario') {
           const ven = document.getElementById('venues');
@@ -768,6 +810,8 @@
         }
       });
     });
+
+    startTimer();
   }
 
   function initCounters() {
