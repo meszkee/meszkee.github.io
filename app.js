@@ -32,14 +32,14 @@
       sc1Desc: '1 289 szó ragozva, 0.7× teknős lassítással és 1 288 élő példamondattal.',
       sc1Badge: '02 · Teljes szótár és stúdióhang',
       sc1Fact: 'Minden szó és mondat előre felvett anyanyelvi MP3-ként szól internet nélkül.',
-      sc2Title: 'Mondatépítő és 7 Padeži eset',
-      sc2Desc: 'Dinamikus kvízek, 56 célzott esetragozási feladat és 2 520 beszélt szó-súgó.',
-      sc2Badge: '03 · Életszerű kvíz és ragozás',
+      sc2Title: 'Párosító és életszerű kvízek',
+      sc2Desc: 'Dinamikus szó- és mondatfeladatok, 2 520 beszélt szó-súgó és széria-bónusz.',
+      sc2Badge: '03 · Interaktív szókincs- és mondatkvíz',
       sc2Fact: 'Érinthető szó-súgók a mondatokban és azonnali offline nyelvtani magyarázat.',
-      sc3Title: 'Élő kiejtés és 30 Azbuka betű',
-      sc3Desc: 'Mikrofonos beszédgyakorlás valós időben, 5 modulos cirill ábécé gyorstrénerrel.',
-      sc3Badge: '04 · Interaktív beszéd és Azbuka',
-      sc3Fact: 'Hangos beszédfelismerés és 30 szerb cirill betű hamis barát tréninggel.',
+      sc3Title: 'Gyakorló Központ: Azbuka és Padeži',
+      sc3Desc: '30 cirill betű, 7 szerb eset (56 gyakorlat), villámkvíz és mondatépítő egy helyen.',
+      sc3Badge: '04 · 30 Azbuka betű és 7 eset',
+      sc3Fact: 'Célzott cirill ábécé és esetragozási edzésforma, villámkvízzel és hibajavítással.',
       sc4Title: 'Napi széria, trófeák és Branko',
       sc4Desc: 'Heti és havi széria-naptár fagyasztással, 3 napi küldetés és 25 Branko kinézet.',
       sc4Badge: '05 · Profil, barátok és ruhatár',
@@ -150,14 +150,14 @@
       sc1Desc: '1,289 declined words, 0.7× slow playback, and 1,288 real Serbian sentences.',
       sc1Badge: '02 · Lexicon & Studio Audio',
       sc1Fact: 'Every word and sentence plays offline from locally bundled MP3 audio.',
-      sc2Title: 'Sentence Quizzes & 7 Padeži',
-      sc2Desc: 'Dynamic exercises, 56 targeted case drills, and 2,520 in-sentence word hints.',
-      sc2Badge: '03 · Context Quizzes & Cases',
+      sc2Title: 'Matching & Dynamic Quizzes',
+      sc2Desc: 'Word matching, fill-in-the-blank drills, 2,520 spoken word hints, and combo streaks.',
+      sc2Badge: '03 · Context Quizzes',
       sc2Fact: 'Tap any word inside an exercise for instant spoken hints and offline grammar help.',
-      sc3Title: 'Live Speaking & 30 Azbuka',
-      sc3Desc: 'Speech recognition feedback paired with the 5-module Cyrillic alphabet trainer.',
-      sc3Badge: '04 · Speaking & False Friends',
-      sc3Fact: 'Master Cyrillic false friends like P, C, B, H and practice real pronunciation.',
+      sc3Title: 'Practice Hub: Azbuka & Padeži',
+      sc3Desc: '30 Cyrillic letters, 7 Serbian cases (56 drills), flash quiz, and sentence builder.',
+      sc3Badge: '04 · 30 Azbuka Letters & 7 Cases',
+      sc3Fact: 'Targeted alphabet drills, case training, mistake review, and rapid XP quizzes.',
       sc4Title: 'Streaks, Quests & Branko',
       sc4Desc: 'Monthly streak calendar with freezes, 3 daily quests, and 25 Branko outfits.',
       sc4Badge: '05 · Profile & Wardrobe',
@@ -268,14 +268,14 @@
       sc1Desc: '1 289 слов со склонениями, замедлением 0.7× и 1 288 живыми примерами.',
       sc1Badge: '02 · Словарь и студийная озвучка',
       sc1Fact: 'Каждое слово и фраза звучат локально из встроенных MP3-файлов без роуминга.',
-      sc2Title: 'Конструктор фраз и 7 падежей',
-      sc2Desc: 'Динамические квизы, 56 заданий Padeži и 2 520 речевых подсказок внутри фраз.',
-      sc2Badge: '03 · Живые квизы и падежи',
+      sc2Title: 'Подбор пар и живые квизы',
+      sc2Desc: 'Динамические упражнения, 2 520 речевых подсказок и бонусы за серию ответов.',
+      sc2Badge: '03 · Интерактивные квизы',
       sc2Fact: 'Нажми на любое слово в задании для мгновенной подсказки и разбора грамматики.',
-      sc3Title: 'Речь и 30 букв Азбуки',
-      sc3Desc: 'Распознавание речи в реальном времени и 5-модульный тренажёр кириллицы.',
-      sc3Badge: '04 · Произношение и Азбука',
-      sc3Fact: 'Разбери ложных друзей кириллицы (P, C, B, H) и отработай чистое сербское звучание.',
+      sc3Title: 'Центр практики: Азбука и Padeži',
+      sc3Desc: '30 букв кириллицы, 7 сербских падежей (56 заданий), блиц-квиз и конструктор фраз.',
+      sc3Badge: '04 · 30 букв Азбуки и 7 падежей',
+      sc3Fact: 'Прицельная тренировка алфавита, склонений Padeži, работа над ошибками и блиц-квиз.',
       sc4Title: 'Ударный режим и Бранко',
       sc4Desc: 'Календарь ударных серий с заморозками, 3 ежедневных задания и 25 образов Бранко.',
       sc4Badge: '05 · Профиль и гардероб',
@@ -363,6 +363,7 @@
     {
       disc: 'disc-blue',
       src: 'assets/img/screens/path.webp',
+      enSrc: 'assets/img/screens/path-en.webp',
       ruSrc: 'assets/img/screens/path-ru.webp',
       badgeKey: 'sc0Badge',
       factKey: 'sc0Fact'
@@ -370,6 +371,7 @@
     {
       disc: 'disc-sky',
       src: 'assets/img/screens/word.webp',
+      enSrc: 'assets/img/screens/word-en.webp',
       ruSrc: 'assets/img/screens/word-ru.webp',
       badgeKey: 'sc1Badge',
       factKey: 'sc1Fact'
@@ -377,20 +379,23 @@
     {
       disc: 'disc-teal',
       src: 'assets/img/screens/quiz.webp',
+      enSrc: 'assets/img/screens/quiz-en.webp',
       ruSrc: 'assets/img/screens/quiz-ru.webp',
       badgeKey: 'sc2Badge',
       factKey: 'sc2Fact'
     },
     {
       disc: 'disc-amber',
-      src: 'assets/img/screens/speaking.webp',
-      ruSrc: 'assets/img/screens/speaking-ru.webp',
+      src: 'assets/img/screens/practice.webp',
+      enSrc: 'assets/img/screens/practice-en.webp',
+      ruSrc: 'assets/img/screens/practice-ru.webp',
       badgeKey: 'sc3Badge',
       factKey: 'sc3Fact'
     },
     {
       disc: 'disc-slate',
       src: 'assets/img/screens/profile.webp',
+      enSrc: 'assets/img/screens/profile-en.webp',
       ruSrc: 'assets/img/screens/profile-ru.webp',
       badgeKey: 'sc4Badge',
       factKey: 'sc4Fact'
@@ -583,7 +588,7 @@
 
     const img = document.getElementById('active-screen-img');
     if (img) {
-      const nextSrc = lang === 'ru' ? item.ruSrc : item.src;
+      const nextSrc = lang === 'ru' ? item.ruSrc : (lang === 'en' ? item.enSrc : item.src);
       if (animate) {
         img.classList.remove('is-swapping');
         void img.offsetWidth;
@@ -746,11 +751,16 @@
       stage.style.setProperty('--py', '0px');
     });
 
-    // Clicking any of the 3 fanned hero phones swaps/jumps cleanly to that screen in #screens
+    // Clicking any of the 3 fanned hero phones swaps/jumps cleanly to that screen in #screens or #venues
     stage.querySelectorAll('[data-hero-swap]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const key = btn.getAttribute('data-hero-swap');
-        const map = { path: 0, word: 1, quiz: 2, speaking: 3, profile: 4 };
+        if (key === 'scenario') {
+          const ven = document.getElementById('venues');
+          if (ven) ven.scrollIntoView({ behavior: 'smooth' });
+          return;
+        }
+        const map = { path: 0, word: 1, quiz: 2, practice: 3, profile: 4 };
         if (key in map) {
           renderScreen(map[key], true);
           const sec = document.getElementById('screens');
