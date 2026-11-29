@@ -807,7 +807,48 @@
     els.forEach((e) => io.observe(e));
   }
 
+  function initMobileMenu() {
+    const toggle = document.getElementById('nav-toggle');
+    const drawer = document.getElementById('mobile-drawer');
+    const header = document.getElementById('site-header');
+    if (!toggle || !drawer) return;
+
+    function setOpen(nextOpen) {
+      toggle.classList.toggle('is-open', nextOpen);
+      toggle.setAttribute('aria-expanded', nextOpen ? 'true' : 'false');
+      if (nextOpen) {
+        drawer.removeAttribute('hidden');
+      } else {
+        drawer.setAttribute('hidden', '');
+      }
+    }
+
+    toggle.addEventListener('click', () => {
+      const isOpen = !drawer.hasAttribute('hidden');
+      setOpen(!isOpen);
+    });
+
+    drawer.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => setOpen(false));
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !drawer.hasAttribute('hidden')) setOpen(false);
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!drawer.hasAttribute('hidden') && header && !header.contains(e.target)) {
+        setOpen(false);
+      }
+    });
+
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 767 && !drawer.hasAttribute('hidden')) setOpen(false);
+    });
+  }
+
   function init() {
+    initMobileMenu();
     initReveals();
     initHeroParallax();
     initCarousel();

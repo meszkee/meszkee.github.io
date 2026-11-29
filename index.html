@@ -44,8 +44,24 @@
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
           <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
         </div>
-        <a href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="navDownload">Letöltés</a>
+        <a href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm nav-cta" data-i18n="navDownload">Letöltés</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menü" data-ui>
+          <span class="nav-bar" aria-hidden="true"></span>
+          <span class="nav-bar" aria-hidden="true"></span>
+          <span class="nav-bar" aria-hidden="true"></span>
+        </button>
       </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden data-ui>
+      <nav class="mobile-nav" aria-label="Mobil navigáció">
+        <a href="#screens" data-i18n="navScreens">Képernyők</a>
+        <a href="#regions" data-i18n="navRegions">Régiók</a>
+        <a href="#venues" data-i18n="navVenues">Helyszínek</a>
+        <a href="#pricing" data-i18n="navPricing">Árak</a>
+        <a href="#faq" data-i18n="navFaq">GYIK</a>
+      </nav>
+      <a href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio" target="_blank" rel="noopener noreferrer" class="btn btn-primary drawer-cta" data-i18n="ctaPrimary">Letöltés Google Play-en</a>
     </div>
   </header>
 

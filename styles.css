@@ -256,6 +256,96 @@ p {
   color: var(--ink);
 }
 
+/* Mobile Hamburger & Drawer */
+.nav-toggle[data-ui] {
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-sm);
+  background: var(--surface);
+  transition: background-color 160ms var(--ease-out);
+}
+
+.nav-toggle[data-ui]:hover {
+  background: var(--surface-2);
+}
+
+.nav-bar {
+  display: block;
+  width: 18px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--ink);
+  transition: transform 240ms var(--ease-out), opacity 180ms ease;
+}
+
+.nav-toggle.is-open .nav-bar:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle.is-open .nav-bar:nth-child(2) {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+.nav-toggle.is-open .nav-bar:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.mobile-drawer[data-ui] {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  background: var(--surface);
+  padding: 16px var(--margin) 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  box-shadow: 0 24px 48px rgba(2, 8, 16, 0.72);
+  animation: drawerDrop 240ms var(--ease-expo);
+}
+
+.mobile-drawer[hidden] {
+  display: none;
+}
+
+@keyframes drawerDrop {
+  from { opacity: 0; transform: translateY(-8px); }
+  to { opacity: 1; transform: none; }
+}
+
+.mobile-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.mobile-nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: var(--step-lead);
+  font-weight: 700;
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  transition: background-color 160ms ease, color 160ms ease;
+}
+
+.mobile-nav a:hover {
+  background: var(--surface-2);
+  color: var(--accent);
+}
+
+.drawer-cta {
+  width: 100%;
+}
+
 /* HERO */
 .hero {
   position: relative;
@@ -1317,8 +1407,13 @@ p {
 
 /* PHONE (<= 767px) */
 @media (max-width: 767px) {
-  .site-nav {
+  .site-nav,
+  .nav-cta {
     display: none;
+  }
+
+  .nav-toggle[data-ui] {
+    display: inline-flex;
   }
 
   .hero {
