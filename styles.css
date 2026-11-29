@@ -486,7 +486,7 @@ p {
 .hero-phones[data-ui] {
   position: relative;
   --card-w: clamp(216px, 19.5vw, 272px);
-  height: clamp(480px, 43vw, 600px);
+  height: clamp(512px, 45.5vw, 636px);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -528,19 +528,29 @@ p {
 .hero-phones[data-ui] .phone-card[data-slot="center"] {
   z-index: 4;
   opacity: 1;
+  pointer-events: auto;
   transform: translateX(0) translateY(0) scale(1);
 }
 
 .hero-phones[data-ui] .phone-card[data-slot="left"] {
   z-index: 2;
   opacity: 0.92;
+  pointer-events: auto;
   transform: translateX(-64%) translateY(24px) scale(0.82);
 }
 
 .hero-phones[data-ui] .phone-card[data-slot="right"] {
-  z-index: 1;
+  z-index: 2;
   opacity: 0.92;
+  pointer-events: auto;
   transform: translateX(64%) translateY(24px) scale(0.82);
+}
+
+.hero-phones[data-ui] .phone-card[data-slot="back"] {
+  z-index: 0;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(0) translateY(28px) scale(0.74);
 }
 
 .hero-phones[data-ui] .phone-card[data-slot="left"]:hover {
@@ -553,6 +563,47 @@ p {
 
 .hero-phones[data-ui] .phone-card[data-slot="center"]:hover {
   transform: translateY(-6px) scale(1);
+}
+
+.hero-dots {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.hero-dot {
+  width: 22px;
+  height: 22px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.hero-dot span {
+  display: block;
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.24);
+  transition: width 260ms var(--ease-expo), background-color 220ms var(--ease-out);
+}
+
+.hero-dot:hover span {
+  background: rgba(255, 255, 255, 0.56);
+}
+
+.hero-dot.is-active span {
+  width: 18px;
+  background: var(--accent);
 }
 
 /* SHARED SECTION HEADER */
@@ -583,8 +634,8 @@ p {
 .screen-tabs {
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  margin-top: 28px;
+  gap: 4px;
+  margin-top: 18px;
 }
 
 .screen-tab {
@@ -592,10 +643,10 @@ p {
   background: transparent;
   border: 0;
   border-radius: var(--radius-md);
-  padding: 16px 24px;
+  padding: 9px 16px;
   display: flex;
   flex-direction: column;
-  gap: 4px;
+  gap: 2px;
   transition: background-color 220ms var(--ease-out), transform 220ms var(--ease-out);
 }
 
@@ -648,6 +699,7 @@ p {
 
 .screen-disc.disc-blue { background: #0f365c; }
 .screen-disc.disc-sky { background: #143963; }
+.screen-disc.disc-violet { background: #261b47; }
 .screen-disc.disc-amber { background: #26293d; }
 .screen-disc.disc-teal { background: #0d3a50; }
 .screen-disc.disc-slate { background: #162945; }
@@ -716,58 +768,6 @@ p {
   font-size: var(--step-small);
   color: var(--muted);
   max-width: 44ch;
-}
-
-.mini-audio-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: flex-start;
-  gap: 8px;
-  background: var(--surface);
-  padding: 12px 14px;
-  border-radius: var(--radius-md);
-}
-
-.chip-btn,
-.track-pill {
-  border: 0;
-  background: var(--surface-2);
-  color: var(--ink);
-  border-radius: 999px;
-  padding: 6px 12px;
-  font-size: var(--step-small);
-  font-weight: 600;
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  transition: background-color 160ms var(--ease-out), color 160ms var(--ease-out), transform 160ms var(--ease-out);
-}
-
-.chip-btn:hover,
-.track-pill:hover {
-  background: var(--surface-3);
-  transform: translateY(-1px);
-}
-
-.chip-btn.is-active,
-.track-pill.is-playing {
-  background: var(--accent);
-  color: var(--accent-ink);
-}
-
-.mini-tracks {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: flex-start;
-  gap: 6px;
-}
-
-.mini-status {
-  width: 100%;
-  text-align: left;
-  font-size: var(--step-small);
-  color: var(--muted);
 }
 
 /* SECTION 2: 10 SERBIAN LANDSCAPES GRID */
@@ -1406,12 +1406,21 @@ p {
 
   .hero {
     min-height: auto;
-    padding-block: 24px 36px;
+    padding-block: 18px 28px;
+  }
+
+  .hero-grid {
+    gap: 20px;
+  }
+
+  .hero-lead {
+    margin-bottom: 18px;
   }
 
   .hero-actions {
     flex-direction: column;
     align-items: stretch;
+    margin-bottom: 20px;
   }
 
   .hero-actions .btn {
@@ -1420,7 +1429,7 @@ p {
 
   .hero-phones[data-ui] {
     --card-w: 186px;
-    height: 416px;
+    height: 448px;
   }
 
   .hero-phones[data-ui] .phone-card {
@@ -1434,6 +1443,10 @@ p {
 
   .hero-phones[data-ui] .phone-card[data-slot="right"] {
     transform: translateX(42%) translateY(18px) scale(0.8);
+  }
+
+  .hero-phones[data-ui] .phone-card[data-slot="back"] {
+    transform: translateX(0) translateY(20px) scale(0.72);
   }
 
   .cap-row,

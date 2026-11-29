@@ -112,7 +112,7 @@
           </dl>
         </div>
 
-        <!-- ROTATING 3-PHONE SHOWCASE (CENTER -> LEFT -> RIGHT -> CENTER) -->
+        <!-- ROTATING 9-SCREEN SHOWCASE (CENTER -> LEFT -> BACK -> RIGHT -> CENTER) -->
         <div class="hero-phones" id="hero-phones" data-ui data-load style="--d:240ms">
           <div class="phones-halo" aria-hidden="true"></div>
 
@@ -127,6 +127,42 @@
           <button type="button" class="phone-card" data-slot="right" data-hero-swap="scenario" aria-label="Belgrádi AI kávézó szerepjáték képernyő">
             <img src="assets/img/screens/scenario.webp" data-hu="assets/img/screens/scenario.webp" data-en="assets/img/screens/scenario-en.webp" data-ru="assets/img/screens/scenario-ru.webp" alt="Serbio belgrádi Skadarlija kávézó AI szerepjáték képernyő" width="780" height="1688" fetchpriority="high" class="localize-screen">
           </button>
+
+          <button type="button" class="phone-card" data-slot="back" data-hero-swap="quiz" aria-label="Párosító és dinamikus kvíz képernyő" aria-hidden="true" tabindex="-1">
+            <img src="assets/img/screens/quiz.webp" data-hu="assets/img/screens/quiz.webp" data-en="assets/img/screens/quiz-en.webp" data-ru="assets/img/screens/quiz-ru.webp" alt="Serbio párosító és szókincs kvíz képernyő" width="780" height="1688" decoding="async" class="localize-screen">
+          </button>
+
+          <button type="button" class="phone-card" data-slot="back" data-hero-swap="azbuka" aria-label="Cirill Azbuka 30 betűs táblázat képernyő" aria-hidden="true" tabindex="-1">
+            <img src="assets/img/screens/azbuka.webp" data-hu="assets/img/screens/azbuka.webp" data-en="assets/img/screens/azbuka-en.webp" data-ru="assets/img/screens/azbuka-ru.webp" alt="Serbio 30 betűs cirill Azbuka táblázat és hamis barát kijelző" width="780" height="1688" decoding="async" class="localize-screen">
+          </button>
+
+          <button type="button" class="phone-card" data-slot="back" data-hero-swap="padezi" aria-label="Padeži 7 szerb eset tréner képernyő" aria-hidden="true" tabindex="-1">
+            <img src="assets/img/screens/padezi.webp" data-hu="assets/img/screens/padezi.webp" data-en="assets/img/screens/padezi-en.webp" data-ru="assets/img/screens/padezi-ru.webp" alt="Serbio Padeži 7 szerb eset gyorstréner képernyő" width="780" height="1688" decoding="async" class="localize-screen">
+          </button>
+
+          <button type="button" class="phone-card" data-slot="back" data-hero-swap="words" aria-label="Szótáram képernyő" aria-hidden="true" tabindex="-1">
+            <img src="assets/img/screens/words.webp" data-hu="assets/img/screens/words.webp" data-en="assets/img/screens/words-en.webp" data-ru="assets/img/screens/words-ru.webp" alt="Serbio offline szótár képernyő cirill és latin alakokkal" width="780" height="1688" decoding="async" class="localize-screen">
+          </button>
+
+          <button type="button" class="phone-card" data-slot="back" data-hero-swap="practice" aria-label="Gyakorló Központ képernyő" aria-hidden="true" tabindex="-1">
+            <img src="assets/img/screens/practice.webp" data-hu="assets/img/screens/practice.webp" data-en="assets/img/screens/practice-en.webp" data-ru="assets/img/screens/practice-ru.webp" alt="Serbio Gyakorló Központ képernyő" width="780" height="1688" decoding="async" class="localize-screen">
+          </button>
+
+          <button type="button" class="phone-card" data-slot="back" data-hero-swap="profile" aria-label="Profil, széria és Branko ruhatár képernyő" aria-hidden="true" tabindex="-1">
+            <img src="assets/img/screens/profile.webp" data-hu="assets/img/screens/profile.webp" data-en="assets/img/screens/profile-en.webp" data-ru="assets/img/screens/profile-ru.webp" alt="Serbio profil, napi küldetések és Branko széria képernyő" width="780" height="1688" decoding="async" class="localize-screen">
+          </button>
+
+          <div class="hero-dots" id="hero-dots" role="group" aria-label="App képernyő választó">
+            <button type="button" class="hero-dot" data-dot="0" aria-label="1 / 9: Szókártya" aria-pressed="false"><span></span></button>
+            <button type="button" class="hero-dot is-active" data-dot="1" aria-label="2 / 9: Tanösvény" aria-pressed="true"><span></span></button>
+            <button type="button" class="hero-dot" data-dot="2" aria-label="3 / 9: AI szerepjáték" aria-pressed="false"><span></span></button>
+            <button type="button" class="hero-dot" data-dot="3" aria-label="4 / 9: Kvízek" aria-pressed="false"><span></span></button>
+            <button type="button" class="hero-dot" data-dot="4" aria-label="5 / 9: Cirill Azbuka" aria-pressed="false"><span></span></button>
+            <button type="button" class="hero-dot" data-dot="5" aria-label="6 / 9: Padeži esetek" aria-pressed="false"><span></span></button>
+            <button type="button" class="hero-dot" data-dot="6" aria-label="7 / 9: Szótáram" aria-pressed="false"><span></span></button>
+            <button type="button" class="hero-dot" data-dot="7" aria-label="8 / 9: Gyakorló Központ" aria-pressed="false"><span></span></button>
+            <button type="button" class="hero-dot" data-dot="8" aria-label="9 / 9: Profil és Branko" aria-pressed="false"><span></span></button>
+          </div>
         </div>
       </div>
     </section>
@@ -157,13 +193,28 @@
             </button>
 
             <button type="button" class="screen-tab" data-screen="3" role="tab" aria-selected="false">
-              <strong data-i18n="sc3Title">Gyakorló Központ: Azbuka és Padeži</strong>
-              <span data-i18n="sc3Desc">30 cirill betű, 7 szerb eset (56 gyakorlat), villámkvíz és mondatépítő egy helyen.</span>
+              <strong data-i18n="sc3Title">Cirill Azbuka betűtábla</strong>
+              <span data-i18n="sc3Desc">Mind a 30 szerb cirill betű, hamis barát figyelmeztetés és stúdiókiejtés.</span>
             </button>
 
             <button type="button" class="screen-tab" data-screen="4" role="tab" aria-selected="false">
-              <strong data-i18n="sc4Title">Napi széria, trófeák és Branko</strong>
-              <span data-i18n="sc4Desc">Heti és havi széria-naptár fagyasztással, 3 napi küldetés és 25 Branko kinézet.</span>
+              <strong data-i18n="sc4Title">Padeži: 7 szerb eset</strong>
+              <span data-i18n="sc4Desc">Alanyeset, birtokos, részes és mind a 7 eset célzott gyakorlattal és puskázóval.</span>
+            </button>
+
+            <button type="button" class="screen-tab" data-screen="5" role="tab" aria-selected="false">
+              <strong data-i18n="sc5Title">Szótáram: 1 289 szó</strong>
+              <span data-i18n="sc5Desc">Kereshető offline szótár 16 témával, ragozással és mindkét írásmóddal.</span>
+            </button>
+
+            <button type="button" class="screen-tab" data-screen="6" role="tab" aria-selected="false">
+              <strong data-i18n="sc6Title">Gyakorló Központ</strong>
+              <span data-i18n="sc6Desc">Villámkvíz, hibajavítás, élő mondatépítő és hallásgyakorlás egy helyen.</span>
+            </button>
+
+            <button type="button" class="screen-tab" data-screen="7" role="tab" aria-selected="false">
+              <strong data-i18n="sc7Title">Napi széria, trófeák és Branko</strong>
+              <span data-i18n="sc7Desc">Heti és havi széria-naptár fagyasztással, 3 napi küldetés és 25 Branko kinézet.</span>
             </button>
           </div>
         </div>
@@ -186,29 +237,6 @@
                   <button type="button" class="reel-btn" id="screen-prev" aria-label="Előző képernyő">&#8592;</button>
                   <button type="button" class="reel-btn" id="screen-next" aria-label="Következő képernyő">&#8594;</button>
                 </div>
-              </div>
-
-              <!-- Compact Audio Lab tucked cleanly inside the screen viewer -->
-              <div class="mini-audio-bar" id="mini-audio-bar">
-                <button type="button" class="chip-btn" id="script-toggle" aria-pressed="false">
-                  <span id="script-toggle-label">Latinica ⇄ Ћирилица</span>
-                </button>
-                <button type="button" class="chip-btn" id="speed-toggle" aria-pressed="false">1.0×</button>
-                <div class="mini-tracks">
-                  <button type="button" class="track-pill is-playing" data-audio="assets/audio/zdravo.mp3">
-                    <span class="track-play" aria-hidden="true">&#9654;</span>
-                    <span class="track-text" data-lat="Zdravo!" data-cyr="Здраво!">Zdravo!</span>
-                  </button>
-                  <button type="button" class="track-pill" data-audio="assets/audio/tok_moze_jedna_kafa_sa_mlekom_molim_vas.mp3">
-                    <span class="track-play" aria-hidden="true">&#9654;</span>
-                    <span class="track-text" data-lat="Kafa sa mlekom" data-cyr="Кафа са млеком">Kafa sa mlekom</span>
-                  </button>
-                  <button type="button" class="track-pill" data-audio="assets/audio/tok_dobar_dan_moze_burek_sa_mesom.mp3">
-                    <span class="track-play" aria-hidden="true">&#9654;</span>
-                    <span class="track-text" data-lat="Burek sa mesom" data-cyr="Бурек са месом">Burek sa mesom</span>
-                  </button>
-                </div>
-                <span class="mini-status" id="audio-status" aria-live="polite" data-i18n="audioHint">Kattints bármelyik szerb kifejezésre.</span>
               </div>
             </div>
           </div>

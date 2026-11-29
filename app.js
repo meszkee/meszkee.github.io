@@ -36,17 +36,26 @@
       sc2Desc: 'Dinamikus szó- és mondatfeladatok, 2 520 beszélt szó-súgó és széria-bónusz.',
       sc2Badge: '03 · Interaktív szókincs- és mondatkvíz',
       sc2Fact: 'Érinthető szó-súgók a mondatokban és azonnali offline nyelvtani magyarázat.',
-      sc3Title: 'Gyakorló Központ: Azbuka és Padeži',
-      sc3Desc: '30 cirill betű, 7 szerb eset (56 gyakorlat), villámkvíz és mondatépítő egy helyen.',
-      sc3Badge: '04 · 30 Azbuka betű és 7 eset',
-      sc3Fact: 'Célzott cirill ábécé és esetragozási edzésforma, villámkvízzel és hibajavítással.',
-      sc4Title: 'Napi széria, trófeák és Branko',
-      sc4Desc: 'Heti és havi széria-naptár fagyasztással, 3 napi küldetés és 25 Branko kinézet.',
-      sc4Badge: '05 · Profil, barátok és ruhatár',
-      sc4Fact: 'Öltöztesd Brankót a 25 elérhető kinézetbe és mentsd a szériád fagyasztással.',
-      audioHint: 'Kattints bármelyik szerb kifejezésre.',
-      audioPlaying: 'Lejátszás:',
-      audioBlocked: 'Kattints még egyszer a hang indításához.',
+      sc3Title: 'Cirill Azbuka betűtábla',
+      sc3Desc: 'Mind a 30 szerb cirill betű, hamis barát figyelmeztetés és stúdiókiejtés.',
+      sc3Badge: '04 · 30 betűs Azbuka és hamis barátok',
+      sc3Fact: 'A hamis barát betűk (В, Н, Р, С, У, Х) külön jelölést és hangmintát kapnak.',
+      sc4Title: 'Padeži: 7 szerb eset',
+      sc4Desc: 'Alanyeset, birtokos, részes és mind a 7 eset célzott gyakorlattal és puskázóval.',
+      sc4Badge: '05 · Mind a 7 szerb eset',
+      sc4Fact: 'Kérdezőszavak, elöljárók és 56 célzott ekavica mondatgyakorlat egy helyen.',
+      sc5Title: 'Szótáram: 1 289 szó',
+      sc5Desc: 'Kereshető offline szótár 16 témával, ragozással és mindkét írásmóddal.',
+      sc5Badge: '06 · 1 289 kereshető szó',
+      sc5Fact: 'Minden főnév és melléknév latin + cirill alakban, példamondattal és hanggal.',
+      sc6Title: 'Gyakorló Központ',
+      sc6Desc: 'Villámkvíz, hibajavítás, élő mondatépítő és hallásgyakorlás egy helyen.',
+      sc6Badge: '07 · Villámkvíz és beszédgyakorlás',
+      sc6Fact: 'Kötetlen gyors edzésformák: villámkvíz, mondatkirakó és hibajavító.',
+      sc7Title: 'Napi széria, trófeák és Branko',
+      sc7Desc: 'Heti és havi széria-naptár fagyasztással, 3 napi küldetés és 25 Branko kinézet.',
+      sc7Badge: '08 · Profil, barátok és ruhatár',
+      sc7Fact: 'Öltöztesd Brankót a 25 elérhető kinézetbe és mentsd a szériád fagyasztással.',
       regionsHeading: 'Negyven egység Szerbián át',
       regionsSub: 'Minden negyedik egység új szerbiai tájegységre visz Belgrádtól Niš erődjéig, cirill csillagképekkel kísérve.',
       r0Desc: 'Köszönések, kávézó, számok',
@@ -154,17 +163,26 @@
       sc2Desc: 'Word matching, fill-in-the-blank drills, 2,520 spoken word hints, and combo streaks.',
       sc2Badge: '03 · Context Quizzes',
       sc2Fact: 'Tap any word inside an exercise for instant spoken hints and offline grammar help.',
-      sc3Title: 'Practice Hub: Azbuka & Padeži',
-      sc3Desc: '30 Cyrillic letters, 7 Serbian cases (56 drills), flash quiz, and sentence builder.',
-      sc3Badge: '04 · 30 Azbuka Letters & 7 Cases',
-      sc3Fact: 'Targeted alphabet drills, case training, mistake review, and rapid XP quizzes.',
-      sc4Title: 'Streaks, Quests & Branko',
-      sc4Desc: 'Monthly streak calendar with freezes, 3 daily quests, and 25 Branko outfits.',
-      sc4Badge: '05 · Profile & Wardrobe',
-      sc4Fact: 'Collect milestone Branko looks for trophies and sync streaks with friends.',
-      audioHint: 'Tap any Serbian phrase to listen.',
-      audioPlaying: 'Playing:',
-      audioBlocked: 'Tap once more to start playback.',
+      sc3Title: 'Cyrillic Azbuka Chart',
+      sc3Desc: 'All 30 Serbian Cyrillic letters with false-friend alerts and native audio.',
+      sc3Badge: '04 · 30-Letter Azbuka Table',
+      sc3Fact: 'False friends like В, Н, Р, С, У, Х are highlighted with real examples and audio.',
+      sc4Title: 'Padeži: 7 Serbian Cases',
+      sc4Desc: 'Nominative, Genitive, Dative, and all 7 cases with drills and cheat sheet.',
+      sc4Badge: '05 · All 7 Grammatical Cases',
+      sc4Fact: 'Question words, endings, and 56 targeted ekavica case drills in one hub.',
+      sc5Title: 'My Dictionary: 1,289 Words',
+      sc5Desc: 'Searchable offline lexicon across 16 topics with Cyrillic, Latin, and audio.',
+      sc5Badge: '06 · 1,289 Offline Entries',
+      sc5Fact: 'Every word includes Latin & Cyrillic spellings, declensions, and native speech.',
+      sc6Title: 'Practice Hub',
+      sc6Desc: 'Lightning quiz, mistake review, live speaking, and sentence builder in one place.',
+      sc6Badge: '07 · Blitz & Speaking Drills',
+      sc6Fact: 'Quick practice drills for speaking, sentence structure, and mistake cleanup.',
+      sc7Title: 'Streaks, Quests & Branko',
+      sc7Desc: 'Monthly streak calendar with freezes, 3 daily quests, and 25 Branko outfits.',
+      sc7Badge: '08 · Profile & Wardrobe',
+      sc7Fact: 'Collect milestone Branko looks for trophies and sync streaks with friends.',
       regionsHeading: 'Forty units across Serbia',
       regionsSub: 'Every four units take you to a new landscape from Belgrade to Niš Fortress with floating Cyrillic stars.',
       r0Desc: 'Greetings, coffee, numbers',
@@ -272,17 +290,26 @@
       sc2Desc: 'Динамические упражнения, 2 520 речевых подсказок и бонусы за серию ответов.',
       sc2Badge: '03 · Интерактивные квизы',
       sc2Fact: 'Нажми на любое слово в задании для мгновенной подсказки и разбора грамматики.',
-      sc3Title: 'Центр практики: Азбука и Padeži',
-      sc3Desc: '30 букв кириллицы, 7 сербских падежей (56 заданий), блиц-квиз и конструктор фраз.',
-      sc3Badge: '04 · 30 букв Азбуки и 7 падежей',
-      sc3Fact: 'Прицельная тренировка алфавита, склонений Padeži, работа над ошибками и блиц-квиз.',
-      sc4Title: 'Ударный режим и Бранко',
-      sc4Desc: 'Календарь ударных серий с заморозками, 3 ежедневных задания и 25 образов Бранко.',
-      sc4Badge: '05 · Профиль и гардероб',
-      sc4Fact: 'Открывай награды, наряжай Бранко в 25 костюмов и соревнуйся с друзьями.',
-      audioHint: 'Нажми на любую сербскую фразу для прослушивания.',
-      audioPlaying: 'Воспроизведение:',
-      audioBlocked: 'Нажми ещё раз для запуска звука.',
+      sc3Title: 'Таблица Азбуки (30 букв)',
+      sc3Desc: 'Все 30 сербских букв, подсказки по ложным друзьям и озвучка каждой буквы.',
+      sc3Badge: '04 · Азбука и ложные друзья',
+      sc3Fact: 'Ложные друзья (В, Н, Р, С, У, Х) выделены отдельно с примерами и звуком.',
+      sc4Title: 'Padeži: 7 сербских падежей',
+      sc4Desc: 'Именительный, родительный, дательный и остальные падежи с подсказками.',
+      sc4Badge: '05 · Все 7 сербских падежей',
+      sc4Fact: 'Вопросы падежей, окончания и 56 упражнений на экавице со шпаргалкой.',
+      sc5Title: 'Мой словарь: 1 289 слов',
+      sc5Desc: 'Офлайн-словарь по 16 темам со склонениями, кириллицей, латиницей и звуком.',
+      sc5Badge: '06 · 1 289 слов в словаре',
+      sc5Fact: 'Каждая карточка содержит латиницу, кириллицу, примеры и студийную озвучку.',
+      sc6Title: 'Центр практики',
+      sc6Desc: 'Блиц-квиз, работа над ошибками, конструктор фраз и разговорная практика.',
+      sc6Badge: '07 · Блиц-квиз и разговорная практика',
+      sc6Fact: 'Быстрые тренировки произношения, порядка слов и повторения ошибок.',
+      sc7Title: 'Ударный режим и Бранко',
+      sc7Desc: 'Календарь ударных серий с заморозками, 3 ежедневных задания и 25 образов Бранко.',
+      sc7Badge: '08 · Профиль и гардероб',
+      sc7Fact: 'Открывай награды, наряжай Бранко в 25 костюмов и соревнуйся с друзьями.',
       regionsHeading: 'Сорок модулей по Сербии',
       regionsSub: 'Каждые четыре модуля открывают новый регион от Белграда до крепости Ниш со звёздной кириллицей.',
       r0Desc: 'Приветствия, кафе, числа',
@@ -385,20 +412,44 @@
       factKey: 'sc2Fact'
     },
     {
+      disc: 'disc-violet',
+      src: 'assets/img/screens/azbuka.webp',
+      enSrc: 'assets/img/screens/azbuka-en.webp',
+      ruSrc: 'assets/img/screens/azbuka-ru.webp',
+      badgeKey: 'sc3Badge',
+      factKey: 'sc3Fact'
+    },
+    {
+      disc: 'disc-teal',
+      src: 'assets/img/screens/padezi.webp',
+      enSrc: 'assets/img/screens/padezi-en.webp',
+      ruSrc: 'assets/img/screens/padezi-ru.webp',
+      badgeKey: 'sc4Badge',
+      factKey: 'sc4Fact'
+    },
+    {
+      disc: 'disc-blue',
+      src: 'assets/img/screens/words.webp',
+      enSrc: 'assets/img/screens/words-en.webp',
+      ruSrc: 'assets/img/screens/words-ru.webp',
+      badgeKey: 'sc5Badge',
+      factKey: 'sc5Fact'
+    },
+    {
       disc: 'disc-amber',
       src: 'assets/img/screens/practice.webp',
       enSrc: 'assets/img/screens/practice-en.webp',
       ruSrc: 'assets/img/screens/practice-ru.webp',
-      badgeKey: 'sc3Badge',
-      factKey: 'sc3Fact'
+      badgeKey: 'sc6Badge',
+      factKey: 'sc6Fact'
     },
     {
       disc: 'disc-slate',
       src: 'assets/img/screens/profile.webp',
       enSrc: 'assets/img/screens/profile-en.webp',
       ruSrc: 'assets/img/screens/profile-ru.webp',
-      badgeKey: 'sc4Badge',
-      factKey: 'sc4Fact'
+      badgeKey: 'sc7Badge',
+      factKey: 'sc7Fact'
     }
   ];
 
@@ -527,7 +578,6 @@
 
   let lang = 'hu';
   let scriptMode = 'lat';
-  let playbackRate = 1.0;
   let activeScreenIdx = 0;
   let activeVenueIdx = 0;
   let reelIndex = 0;
@@ -535,24 +585,16 @@
 
   const badgeText = () => ({ hu: 'küldetés', en: 'missions', ru: 'миссии' }[lang] || 'küldetés');
 
-  function setStatus(msg) {
-    const el = document.getElementById('audio-status');
-    if (el) el.textContent = msg;
-  }
-
-  function playSample(src, labelEl, btnEl) {
+  function playSample(src, btnEl) {
     if (activeAudio) {
       activeAudio.pause();
       activeAudio.currentTime = 0;
     }
-    document.querySelectorAll('.track-pill.is-playing, .audio-hero-btn.is-playing').forEach((n) => n.classList.remove('is-playing'));
+    document.querySelectorAll('.audio-hero-btn.is-playing').forEach((n) => n.classList.remove('is-playing'));
 
     const audio = new Audio(src);
-    audio.playbackRate = playbackRate;
     activeAudio = audio;
     if (btnEl) btnEl.classList.add('is-playing');
-    const txt = labelEl ? labelEl.textContent : 'Zdravo!';
-    setStatus(`${I18N[lang].audioPlaying} „${txt}” (${playbackRate === 0.7 ? '0.7×' : '1.0×'})`);
 
     audio.addEventListener('ended', () => {
       if (btnEl) btnEl.classList.remove('is-playing');
@@ -562,7 +604,6 @@
     if (p && typeof p.catch === 'function') {
       p.catch(() => {
         if (btnEl) btnEl.classList.remove('is-playing');
-        setStatus(I18N[lang].audioBlocked);
       });
     }
   }
@@ -649,13 +690,6 @@
     document.querySelectorAll('[data-lat][data-cyr]').forEach((el) => {
       el.textContent = scriptMode === 'cyr' ? el.getAttribute('data-cyr') : el.getAttribute('data-lat');
     });
-    const toggle = document.getElementById('script-toggle');
-    const lbl = document.getElementById('script-toggle-label');
-    if (toggle && lbl) {
-      toggle.setAttribute('aria-pressed', scriptMode === 'cyr' ? 'true' : 'false');
-      toggle.classList.toggle('is-active', scriptMode === 'cyr');
-      lbl.textContent = scriptMode === 'cyr' ? 'Ћирилица ⇄ Latinica' : 'Latinica ⇄ Ћирилица';
-    }
     const heroLbl = document.getElementById('hero-audio-label');
     if (heroLbl) {
       heroLbl.textContent = scriptMode === 'cyr' ? I18N[lang].heroAudioCyr : I18N[lang].heroAudioLat;
@@ -737,7 +771,13 @@
     const stage = document.getElementById('hero-phones');
     if (!stage) return;
     const cards = Array.from(stage.querySelectorAll('.phone-card[data-slot]'));
+    const dots = Array.from(stage.querySelectorAll('.hero-dot[data-dot]'));
+    const N = cards.length;
+    if (!N) return;
+
     const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let activeIdx = cards.findIndex((c) => c.getAttribute('data-slot') === 'center');
+    if (activeIdx < 0) activeIdx = 0;
     let timer = null;
 
     if (!reduced) {
@@ -756,21 +796,38 @@
       });
     }
 
-    // Rotate 3 slots: center -> left, left -> right, right -> center
-    function rotateStep(reverse) {
-      cards.forEach((card) => {
-        const cur = card.getAttribute('data-slot');
-        const next = reverse
-          ? (cur === 'left' ? 'center' : cur === 'center' ? 'right' : 'left')
-          : (cur === 'center' ? 'left' : cur === 'left' ? 'right' : 'center');
-        card.setAttribute('data-slot', next);
+    function syncSlots() {
+      const leftIdx = (activeIdx - 1 + N) % N;
+      const rightIdx = (activeIdx + 1) % N;
+
+      cards.forEach((card, i) => {
+        let slot = 'back';
+        if (i === activeIdx) slot = 'center';
+        else if (i === leftIdx) slot = 'left';
+        else if (i === rightIdx) slot = 'right';
+
+        card.setAttribute('data-slot', slot);
+        const hidden = slot === 'back';
+        card.setAttribute('aria-hidden', hidden ? 'true' : 'false');
+        card.tabIndex = hidden ? -1 : 0;
       });
+
+      dots.forEach((dot, i) => {
+        const on = i === activeIdx;
+        dot.classList.toggle('is-active', on);
+        dot.setAttribute('aria-pressed', on ? 'true' : 'false');
+      });
+    }
+
+    function goTo(nextIdx) {
+      activeIdx = ((nextIdx % N) + N) % N;
+      syncSlots();
     }
 
     function startTimer() {
       if (reduced) return;
       clearInterval(timer);
-      timer = setInterval(() => rotateStep(false), 3800);
+      timer = setInterval(() => goTo(activeIdx + 1), 3800);
     }
 
     function stopTimer() {
@@ -783,16 +840,11 @@
     stage.addEventListener('focusin', stopTimer);
     stage.addEventListener('focusout', startTimer);
 
-    cards.forEach((btn) => {
+    cards.forEach((btn, i) => {
       btn.addEventListener('click', () => {
         const slot = btn.getAttribute('data-slot');
-        if (slot === 'right') {
-          rotateStep(false);
-          startTimer();
-          return;
-        }
-        if (slot === 'left') {
-          rotateStep(true);
+        if (slot === 'right' || slot === 'left') {
+          goTo(i);
           startTimer();
           return;
         }
@@ -802,7 +854,7 @@
           if (ven) ven.scrollIntoView({ behavior: 'smooth' });
           return;
         }
-        const map = { path: 0, word: 1, quiz: 2, practice: 3, profile: 4 };
+        const map = { path: 0, word: 1, quiz: 2, azbuka: 3, padezi: 4, words: 5, practice: 6, profile: 7 };
         if (key in map) {
           renderScreen(map[key], true);
           const sec = document.getElementById('screens');
@@ -811,6 +863,14 @@
       });
     });
 
+    dots.forEach((dot, i) => {
+      dot.addEventListener('click', () => {
+        goTo(i);
+        startTimer();
+      });
+    });
+
+    syncSlots();
     startTimer();
   }
 
@@ -902,36 +962,12 @@
       btn.addEventListener('click', () => applyLang(btn.getAttribute('data-lang')));
     });
 
-    const scriptBtn = document.getElementById('script-toggle');
-    if (scriptBtn) {
-      scriptBtn.addEventListener('click', () => {
-        scriptMode = scriptMode === 'lat' ? 'cyr' : 'lat';
-        applyScript();
-      });
-    }
-
-    const speedBtn = document.getElementById('speed-toggle');
-    if (speedBtn) {
-      speedBtn.addEventListener('click', () => {
-        playbackRate = playbackRate === 1.0 ? 0.7 : 1.0;
-        speedBtn.textContent = playbackRate === 0.7 ? '0.7×' : '1.0×';
-        speedBtn.classList.toggle('is-active', playbackRate === 0.7);
-        speedBtn.setAttribute('aria-pressed', playbackRate === 0.7 ? 'true' : 'false');
-      });
-    }
-
     const heroAudioBtn = document.getElementById('hero-audio-btn');
     if (heroAudioBtn) {
       heroAudioBtn.addEventListener('click', () => {
-        playSample('assets/audio/zdravo.mp3', document.getElementById('hero-audio-label'), heroAudioBtn);
+        playSample('assets/audio/zdravo.mp3', heroAudioBtn);
       });
     }
-
-    document.querySelectorAll('.track-pill[data-audio]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        playSample(btn.getAttribute('data-audio'), btn.querySelector('.track-text'), btn);
-      });
-    });
 
     document.querySelectorAll('#screen-tabs .screen-tab').forEach((btn) => {
       btn.addEventListener('click', () => {
