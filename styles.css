@@ -503,75 +503,51 @@ p {
   transition: transform 320ms var(--ease-out);
 }
 
-.phone-card {
-  background: transparent;
-  border: 0;
+.hero-phones[data-ui] .phone-card {
+  background: #060e18;
+  border: 5px solid #24364e;
   padding: 0;
-  border-radius: 28px;
+  border-radius: 30px;
   overflow: hidden;
-  transition: transform 480ms var(--ease-expo), opacity 320ms var(--ease-out);
+  box-shadow: 0 24px 56px rgba(2, 8, 16, 0.72);
+  transition: transform 320ms var(--ease-expo);
 }
 
-.phone-card img {
+.hero-phones[data-ui] .phone-card img {
   width: 100%;
   height: auto;
   display: block;
 }
 
-.phone-center {
+.hero-phones[data-ui] .phone-center {
   position: relative;
   z-index: 4;
-  width: clamp(220px, 21vw, 286px);
-  transform: translate3d(var(--px), var(--py), 0);
-  animation: floatMain 6s ease-in-out infinite alternate;
+  width: clamp(230px, 21vw, 286px);
 }
 
-.phone-left,
-.phone-right {
+.hero-phones[data-ui] .phone-left,
+.hero-phones[data-ui] .phone-right {
   position: absolute;
   z-index: 2;
-  width: clamp(172px, 16.5vw, 224px);
+  top: 42px;
+  width: clamp(166px, 16vw, 214px);
 }
 
-.phone-left {
-  left: clamp(4px, 3vw, 38px);
-  transform: translate3d(calc(var(--px) * -0.6), calc(18px + var(--py) * 0.7), 0) rotate(-7deg);
-  animation: floatSideL 7s ease-in-out infinite alternate;
+.hero-phones[data-ui] .phone-left {
+  left: 0;
 }
 
-.phone-right {
-  right: clamp(4px, 3vw, 38px);
-  transform: translate3d(calc(var(--px) * -0.6), calc(18px + var(--py) * 0.7), 0) rotate(7deg);
-  animation: floatSideR 7s ease-in-out infinite alternate;
+.hero-phones[data-ui] .phone-right {
+  right: 0;
 }
 
-.phone-left:hover {
-  z-index: 5;
-  transform: translateY(-6px) rotate(-3deg) scale(1.04);
+.hero-phones[data-ui] .phone-left:hover,
+.hero-phones[data-ui] .phone-right:hover {
+  transform: translateY(-10px);
 }
 
-.phone-right:hover {
-  z-index: 5;
-  transform: translateY(-6px) rotate(3deg) scale(1.04);
-}
-
-.phone-center:hover {
-  transform: translateY(-6px) scale(1.02);
-}
-
-@keyframes floatMain {
-  from { translate: 0 0; }
-  to { translate: 0 -10px; }
-}
-
-@keyframes floatSideL {
-  from { translate: 0 4px; }
-  to { translate: 0 -8px; }
-}
-
-@keyframes floatSideR {
-  from { translate: 0 -6px; }
-  to { translate: 0 6px; }
+.hero-phones[data-ui] .phone-center:hover {
+  transform: translateY(-6px);
 }
 
 /* SHARED SECTION HEADER */
@@ -671,11 +647,14 @@ p {
 .screen-disc.disc-teal { background: #0d3a50; }
 .screen-disc.disc-slate { background: #162945; }
 
-.phone-viewer {
+.screen-stage[data-ui] .phone-viewer {
   position: relative;
   z-index: 2;
-  width: clamp(230px, 22vw, 290px);
-  border-radius: 30px;
+  width: clamp(248px, 23vw, 308px);
+  border: 5px solid #24364e;
+  border-radius: 32px;
+  background: #060e18;
+  box-shadow: 0 24px 56px rgba(2, 8, 16, 0.72);
   overflow: hidden;
 }
 
@@ -1257,32 +1236,36 @@ p {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 18px;
   min-height: 360px;
 }
 
-.cta-phone-back,
-.cta-phone-front {
-  width: clamp(160px, 16vw, 220px);
-  border-radius: 26px;
-  transition: transform 420ms var(--ease-expo);
+.cta-phones[data-ui] .cta-phone-back,
+.cta-phones[data-ui] .cta-phone-front {
+  width: clamp(162px, 16vw, 214px);
+  border: 5px solid #24364e;
+  border-radius: 28px;
+  background: #060e18;
+  box-shadow: 0 22px 48px rgba(2, 8, 16, 0.68);
+  transition: transform 360ms var(--ease-expo);
 }
 
-.cta-phone-back {
-  transform: translateX(22px) rotate(-7deg);
+.cta-phones[data-ui] .cta-phone-back {
+  transform: translateY(-10px);
 }
 
-.cta-phone-front {
+.cta-phones[data-ui] .cta-phone-front {
   position: relative;
   z-index: 2;
-  transform: translateX(-22px) rotate(5deg);
+  transform: translateY(14px);
 }
 
 .cta-card:hover .cta-phone-back {
-  transform: translateX(10px) rotate(-9deg);
+  transform: translateY(-18px);
 }
 
 .cta-card:hover .cta-phone-front {
-  transform: translateX(-10px) rotate(7deg) translateY(-6px);
+  transform: translateY(6px);
 }
 
 .cta-branko {
@@ -1434,13 +1417,18 @@ p {
     min-height: 390px;
   }
 
-  .phone-left,
-  .phone-right {
-    width: 144px;
+  .hero-phones[data-ui] .phone-left,
+  .hero-phones[data-ui] .phone-right {
+    width: 132px;
+    top: 30px;
+    border-width: 4px;
+    border-radius: 22px;
   }
 
-  .phone-center {
-    width: 196px;
+  .hero-phones[data-ui] .phone-center {
+    width: 192px;
+    border-width: 4px;
+    border-radius: 24px;
   }
 
   .cap-row,
