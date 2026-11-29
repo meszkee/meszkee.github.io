@@ -3,728 +3,459 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title id="meta-title">Serbio: Tanulj szerbül offline</title>
+  <title id="meta-title">Serbio: Tanulj szerbül offline | 1 140 lecke, 9 000+ hang, 10 AI helyszín</title>
+  <meta id="meta-desc" name="description" content="Tanulj szerbül offline reklámok nélkül: 40 egység A1-től B2-ig, 1 140 lecke, 1 289 szó, 9 000+ stúdióhang, Cirill Azbuka és Padeži trénerek, 10 belgrádi AI szerepjáték.">
   <meta name="google-site-verification" content="google5a0ad7470a84e2ff" />
-  <meta name="description" id="meta-desc" content="1 140 szerb lecke A1-től B2-ig, 1 289 szó, 9 000+ stúdióhang, 10 AI helyszín és azonnali latin-cirill váltó internet és reklámok nélkül.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://serbio.app/">
   <meta property="og:title" content="Serbio: Tanulj szerbül offline">
-  <meta property="og:description" content="1 140 szerb lecke A1-től B2-ig, 1 289 szó, 9 000+ stúdióhang, 10 AI helyszín és azonnali latin-cirill váltó internet és reklámok nélkül.">
+  <meta property="og:description" content="40 egység A1-től B2-ig, 1 140 lecke, 1 289 szó, 9 000+ szerb stúdióhang és 10 belgrádi AI helyszín, internet és hirdetések nélkül.">
   <meta property="og:image" content="https://serbio.app/assets/img/feature-graphic-hu.png">
-  <meta name="theme-color" content="#060E18">
+  <meta property="og:url" content="https://serbio.app/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/png" href="assets/img/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Condensed:wght@700;800;900&family=Sofia+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script>document.documentElement.classList.add('js');</script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skipLink">Ugrás a tartalomhoz</a>
 
+  <!-- CLEAN STICKY NAVIGATION -->
   <header class="site-header" id="site-header">
     <div class="wrap header-inner">
-      <a href="#top" class="brand" aria-label="Serbio">
-        <img src="assets/img/icon.png" alt="Serbio" class="brand-icon" width="34" height="34">
-        <span class="brand-wordmark" id="nav-wordmark">SERBIO</span>
+      <a class="brand" href="#top" aria-label="Serbio">
+        <img src="assets/img/icon.png" alt="Serbio app ikon" width="34" height="34" class="brand-icon">
+        <span class="brand-name" id="nav-wordmark">Serbio</span>
       </a>
 
       <nav class="site-nav" aria-label="Fő navigáció">
-        <a href="#regions" class="nav-link" data-i18n="navRegions">Régiók</a>
-        <a href="#features" class="nav-link" data-i18n="navFeatures">App</a>
-        <a href="#venues" class="nav-link" data-i18n="navVenues">Helyszínek</a>
-        <a href="#pricing" class="nav-link" data-i18n="navPricing">Árak</a>
-        <a href="#faq" class="nav-link" data-i18n="navFaq">GYIK</a>
+        <a href="#screens" data-i18n="navScreens">Képernyők</a>
+        <a href="#regions" data-i18n="navRegions">Régiók</a>
+        <a href="#venues" data-i18n="navVenues">Helyszínek</a>
+        <a href="#pricing" data-i18n="navPricing">Árak</a>
+        <a href="#faq" data-i18n="navFaq">GYIK</a>
       </nav>
 
       <div class="header-actions">
-        <div class="lang-group" role="group" aria-label="Language switcher">
+        <div class="lang-switch" role="group" aria-label="Language" data-ui>
           <button type="button" class="lang-btn is-active" data-lang="hu" aria-pressed="true">HU</button>
           <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
           <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
         </div>
-        <a
-          href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio"
-          target="_blank"
-          rel="noopener noreferrer"
-          class="btn btn-accent nav-cta"
-          data-i18n="navDownload"
-        >Letöltés</a>
+        <a href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-i18n="navDownload">Letöltés</a>
       </div>
     </div>
   </header>
 
   <main id="main">
-    <!-- HERO: Atmospheric Kalemegdan backdrop + Masked Headline + Live App Audio Studio -->
+    <!-- HERO: CALM HEADLINE + 3 FANNED REAL SERBIO SCREENSHOTS -->
     <section id="top" class="hero">
-      <img
-        src="assets/img/regions/belgrade-kalemegdan.webp"
-        alt="Belgrád, Kalemegdan erőd éjszakai panorámája"
-        class="hero-bg"
-        width="1600"
-        height="900"
-        fetchpriority="high"
-      >
-      <div class="hero-scrim" aria-hidden="true"></div>
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="assets/img/regions/belgrade-kalemegdan.webp" alt="" width="1600" height="1066" fetchpriority="high" class="hero-bg-img">
+        <div class="hero-scrim"></div>
+      </div>
 
       <div class="wrap hero-grid">
         <div class="hero-copy">
-          <h1 class="hero-title lines" id="hero-title" data-i18n-lines="heroTitle">
-            <span class="line"><span data-line style="--i:0">BESZÉLJ</span></span>
-            <span class="line"><span data-line style="--i:1">SZERBÜL</span></span>
+          <h1 class="hero-title" data-load style="--d:100ms" data-i18n-lines="heroTitle">
+            <span class="line"><span>Tanulj szerbül,</span></span>
+            <span class="line"><span>offline bárhol.</span></span>
           </h1>
 
-          <p class="hero-lead" data-load style="--d:320ms" data-i18n="heroLead">
-            1 140 lecke A1-től B2-ig, 1 289 szótári szó, 9 000+ stúdióhang és 10 AI helyszín, internet és reklámok nélkül.
+          <p class="hero-lead" data-load style="--d:180ms" data-i18n="heroLead">
+            Teljes A1–B2 offline tananyag: 40 egység, 1 140 lecke, 1 289 szó és 9 000+ anyanyelvi hang, cirill és latin írásmóddal, reklámok nélkül.
           </p>
 
-          <div class="hero-actions" data-load style="--d:420ms">
-            <a
-              href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="btn btn-accent btn-large"
-              data-i18n="ctaPrimary"
-            >Letöltés Google Play-en</a>
-            <a href="#features" class="link-plain" data-i18n="heroSecondary">Nézd meg belülről</a>
+          <div class="hero-actions" data-load style="--d:300ms">
+            <a href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="ctaPrimary">Letöltés Google Play-en</a>
+            <button type="button" class="btn btn-ghost audio-hero-btn" id="hero-audio-btn" data-ui>
+              <span class="audio-eq" aria-hidden="true"><span></span><span></span><span></span></span>
+              <span id="hero-audio-label" data-lat="Hangminta: „Zdravo!”" data-cyr="Звук: „Здраво!”">Hangminta: „Zdravo!”</span>
+            </button>
           </div>
 
-          <div class="hero-metrics" data-load style="--d:520ms">
-            <div class="metric-item">
-              <span class="metric-num" data-count="40">40</span>
-              <span class="metric-label" data-i18n="mUnits">egység</span>
+          <dl class="hero-stats" data-load style="--d:380ms">
+            <div class="hero-stat">
+              <dt><span class="count-num" data-target="40">40</span></dt>
+              <dd data-i18n="mUnits">egység</dd>
             </div>
-            <div class="metric-item">
-              <span class="metric-num" data-count="1140">1 140</span>
-              <span class="metric-label" data-i18n="mLessons">lecke</span>
+            <div class="hero-stat">
+              <dt><span class="count-num" data-target="1140">1 140</span></dt>
+              <dd data-i18n="mLessons">lecke</dd>
             </div>
-            <div class="metric-item">
-              <span class="metric-num" data-count="1289">1 289</span>
-              <span class="metric-label" data-i18n="mWords">szó</span>
+            <div class="hero-stat">
+              <dt><span class="count-num" data-target="1289">1 289</span></dt>
+              <dd data-i18n="mWords">szó</dd>
             </div>
-            <div class="metric-item">
-              <span class="metric-num" data-count="9000" data-suffix="+">9 000+</span>
-              <span class="metric-label" data-i18n="mVoices">hang</span>
+            <div class="hero-stat">
+              <dt><span class="count-num" data-target="9000" data-suffix="+">9 000+</span></dt>
+              <dd data-i18n="mVoices">stúdióhang</dd>
             </div>
+          </dl>
+        </div>
+
+        <!-- FANNED REAL SERBIO APP PHONES (CLICKABLE + PARALLAX) -->
+        <div class="hero-phones" id="hero-phones" data-ui data-load style="--d:240ms">
+          <div class="phones-halo" aria-hidden="true"></div>
+
+          <button type="button" class="phone-card phone-left" data-hero-swap="word" aria-label="Szókártya képernyő">
+            <img src="assets/img/screens/word.webp" data-hu="assets/img/screens/word.webp" data-en="assets/img/screens/word.webp" data-ru="assets/img/screens/word-ru.webp" alt="Serbio szókártya képernyő cirill és latin írással" width="582" height="1258" fetchpriority="high" class="localize-screen">
+          </button>
+
+          <button type="button" class="phone-card phone-center is-focused" data-hero-swap="path" aria-label="Tanösvény képernyő">
+            <img src="assets/img/screens/path.webp" data-hu="assets/img/screens/path.webp" data-en="assets/img/screens/path.webp" data-ru="assets/img/screens/path-ru.webp" alt="Serbio belgrádi Kalemegdan tanösvény képernyő Brankóval" width="582" height="1258" fetchpriority="high" class="localize-screen">
+          </button>
+
+          <button type="button" class="phone-card phone-right" data-hero-swap="speaking" aria-label="Beszédgyakorló képernyő">
+            <img src="assets/img/screens/speaking.webp" data-hu="assets/img/screens/speaking.webp" data-en="assets/img/screens/speaking.webp" data-ru="assets/img/screens/speaking-ru.webp" alt="Serbio élő kiejtésgyakorló képernyő" width="582" height="1258" fetchpriority="high" class="localize-screen">
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: INTERACTIVE APP SCREENSHOTS WALKTHROUGH (OBJECT ON A DISC) -->
+    <section id="screens" class="screens-section">
+      <div class="wrap screens-grid">
+        <div class="screens-left" data-reveal>
+          <h2 class="section-title" data-i18n="screensHeading">Nézz bele az appba</h2>
+          <p class="section-sub" data-i18n="screensSub">
+            Valódi alkalmazás-képernyők a belgrádi tanösvénytől a kiejtésgyakorlóig. Kattints bármelyik modulra.
+          </p>
+
+          <div class="screen-tabs" id="screen-tabs" role="tablist" aria-label="App képernyők">
+            <button type="button" class="screen-tab is-active" data-screen="0" role="tab" aria-selected="true">
+              <strong data-i18n="sc0Title">Kanyargós tanösvény</strong>
+              <span data-i18n="sc0Desc">40 egység, 260 csomópont, 80 Branko állomás és azonnali Cirill/Latin váltó.</span>
+            </button>
+
+            <button type="button" class="screen-tab" data-screen="1" role="tab" aria-selected="false">
+              <strong data-i18n="sc1Title">Szókártyák és 9 000+ hang</strong>
+              <span data-i18n="sc1Desc">1 289 szó ragozva, 0.7× teknős lassítással és 1 288 élő példamondattal.</span>
+            </button>
+
+            <button type="button" class="screen-tab" data-screen="2" role="tab" aria-selected="false">
+              <strong data-i18n="sc2Title">Mondatépítő és 7 Padeži eset</strong>
+              <span data-i18n="sc2Desc">Dinamikus kvízek, 56 célzott esetragozási feladat és 2 520 beszélt szó-súgó.</span>
+            </button>
+
+            <button type="button" class="screen-tab" data-screen="3" role="tab" aria-selected="false">
+              <strong data-i18n="sc3Title">Élő kiejtés és 30 Azbuka betű</strong>
+              <span data-i18n="sc3Desc">Mikrofonos beszédgyakorlás valós időben, 5 modulos cirill ábécé gyorstrénerrel.</span>
+            </button>
+
+            <button type="button" class="screen-tab" data-screen="4" role="tab" aria-selected="false">
+              <strong data-i18n="sc4Title">Napi széria, trófeák és Branko</strong>
+              <span data-i18n="sc4Desc">Heti és havi széria-naptár fagyasztással, 3 napi küldetés és 25 Branko kinézet.</span>
+            </button>
           </div>
         </div>
 
-        <!-- Live Working Serbio App Widget right in the Hero -->
-        <aside class="hero-app shutter" data-ui aria-label="Élő belgrádi hangstúdió">
-          <div class="app-bar">
-            <div class="app-brand-mini">
-              <img src="assets/img/branko_kalemegdan.png" alt="Branko Kalemegdan" width="38" height="38">
+        <div class="screens-right" data-reveal>
+          <div class="screen-stage" data-ui>
+            <div class="screen-disc" id="screen-disc" aria-hidden="true"></div>
+
+            <div class="phone-viewer">
+              <img id="active-screen-img" src="assets/img/screens/path.webp" alt="Serbio alkalmazás képernyő" width="582" height="1258" class="phone-main-img">
+            </div>
+
+            <div class="screen-controls">
+              <div class="screen-caption-row">
+                <div class="screen-caption">
+                  <span class="caption-badge" id="active-screen-badge" data-i18n="sc0Badge">01 · Belgrád, Kalemegdan</span>
+                  <p id="active-screen-fact" data-i18n="sc0Fact">Egyetlen koppintással válthatsz latin és cirill betűk között lecke közben is.</p>
+                </div>
+                <div class="screen-nav">
+                  <button type="button" class="reel-btn" id="screen-prev" aria-label="Előző képernyő">&#8592;</button>
+                  <button type="button" class="reel-btn" id="screen-next" aria-label="Következő képernyő">&#8594;</button>
+                </div>
+              </div>
+
+              <!-- Compact Audio Lab tucked cleanly inside the screen viewer -->
+              <div class="mini-audio-bar" id="mini-audio-bar">
+                <button type="button" class="chip-btn" id="script-toggle" aria-pressed="false">
+                  <span id="script-toggle-label">Latinica ⇄ Ћирилица</span>
+                </button>
+                <button type="button" class="chip-btn" id="speed-toggle" aria-pressed="false">1.0×</button>
+                <div class="mini-tracks">
+                  <button type="button" class="track-pill is-playing" data-audio="assets/audio/zdravo.mp3">
+                    <span class="track-play" aria-hidden="true">&#9654;</span>
+                    <span class="track-text" data-lat="Zdravo!" data-cyr="Здраво!">Zdravo!</span>
+                  </button>
+                  <button type="button" class="track-pill" data-audio="assets/audio/tok_moze_jedna_kafa_sa_mlekom_molim_vas.mp3">
+                    <span class="track-play" aria-hidden="true">&#9654;</span>
+                    <span class="track-text" data-lat="Kafa sa mlekom" data-cyr="Кафа са млеком">Kafa sa mlekom</span>
+                  </button>
+                  <button type="button" class="track-pill" data-audio="assets/audio/tok_dobar_dan_moze_burek_sa_mesom.mp3">
+                    <span class="track-play" aria-hidden="true">&#9654;</span>
+                    <span class="track-text" data-lat="Burek sa mesom" data-cyr="Бурек са месом">Burek sa mesom</span>
+                  </button>
+                </div>
+                <span class="mini-status" id="audio-status" aria-live="polite" data-i18n="audioHint">Kattints bármelyik szerb kifejezésre.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 10 SERBIAN LANDSCAPES GRID -->
+    <section id="regions" class="regions-section">
+      <div class="wrap regions-head" data-reveal>
+        <h2 class="section-title" data-i18n="regionsHeading">Negyven egység Szerbián át</h2>
+        <p class="section-sub" data-i18n="regionsSub">
+          Minden negyedik egység új szerbiai tájegységre visz Belgrádtól Niš erődjéig, cirill csillagképekkel kísérve.
+        </p>
+      </div>
+
+      <div class="wrap regions-grid" id="regions-grid" data-reveal>
+          <article class="region-card">
+            <div class="region-img-wrap"><img src="assets/img/regions/belgrade-kalemegdan.webp" alt="Beograd Kalemegdan" width="640" height="426" loading="lazy"></div>
+            <div class="region-meta"><span>A1 · 01–04</span><h3>Beograd: Kalemegdan</h3><p data-i18n="r0Desc">Köszönések, kávézó, számok</p></div>
+          </article>
+          <article class="region-card">
+            <div class="region-img-wrap"><img src="assets/img/regions/belgrade-saint-sava.webp" alt="Hram Svetog Save" width="640" height="426" loading="lazy"></div>
+            <div class="region-meta"><span>A1 · 05–08</span><h3>Hram Svetog Save</h3><p data-i18n="r1Desc">Család, időpontok, étterem</p></div>
+          </article>
+          <article class="region-card">
+            <div class="region-img-wrap"><img src="assets/img/regions/novi-sad-sunset.webp" alt="Petrovaradin Újvidék" width="640" height="426" loading="lazy"></div>
+            <div class="region-meta"><span>A1–A2 · 09–12</span><h3>Petrovaradin</h3><p data-i18n="r2Desc">Közlekedés, múlt idő (Perfekat)</p></div>
+          </article>
+          <article class="region-card">
+            <div class="region-img-wrap"><img src="assets/img/regions/subotica-palic.webp" alt="Subotica és Palić" width="640" height="426" loading="lazy"></div>
+            <div class="region-meta"><span>A2 · 13–16</span><h3>Subotica i Palić</h3><p data-i18n="r3Desc">Piacozás, árak, melléknevek</p></div>
+          </article>
+          <article class="region-card">
+            <div class="region-img-wrap"><img src="assets/img/regions/drina-tara.webp" alt="Drina és Tara" width="640" height="426" loading="lazy"></div>
+            <div class="region-meta"><span>A2 · 17–20</span><h3>Drina i Tara</h3><p data-i18n="r4Desc">Utazás, szállás, jövő idő (Futur)</p></div>
+          </article>
+          <article class="region-card">
+            <div class="region-img-wrap"><img src="assets/img/regions/zlatibor-night.webp" alt="Zlatibor éjszaka" width="640" height="426" loading="lazy"></div>
+            <div class="region-meta"><span>B1 · 21–24</span><h3>Zlatibor visovi</h3><p data-i18n="r5Desc">Vélemény, egészség, történetek</p></div>
+          </article>
+          <article class="region-card">
+            <div class="region-img-wrap"><img src="assets/img/regions/uvac-canyon.webp" alt="Uvac kanyon" width="640" height="426" loading="lazy"></div>
+            <div class="region-meta"><span>B1 · 25–28</span><h3>Kanjon Uvca</h3><p data-i18n="r6Desc">Munka, ügyintézés, mind a 7 eset</p></div>
+          </article>
+          <article class="region-card">
+            <div class="region-img-wrap"><img src="assets/img/regions/golubac-fortress.webp" alt="Galambóc és Vaskapu" width="640" height="426" loading="lazy"></div>
+            <div class="region-meta"><span>B1–B2 · 29–32</span><h3>Golubac i Đerdap</h3><p data-i18n="r7Desc">Feltételes mód és igepárok</p></div>
+          </article>
+          <article class="region-card">
+            <div class="region-img-wrap"><img src="assets/img/regions/djavolja-varos.webp" alt="Đavolja Varoš" width="640" height="426" loading="lazy"></div>
+            <div class="region-meta"><span>B2 · 33–36</span><h3>Đavolja Varoš</h3><p data-i18n="r8Desc">Viták, sajtóhírek, idiómák</p></div>
+          </article>
+          <article class="region-card">
+            <div class="region-img-wrap"><img src="assets/img/regions/nis-fortress.webp" alt="Niška tvrđava" width="640" height="426" loading="lazy"></div>
+            <div class="region-meta"><span>B2 · 37–40</span><h3>Niška tvrđava</h3><p data-i18n="r9Desc">Beszélt szleng és klitikum-szórend</p></div>
+          </article>
+      </div>
+    </section>
+
+    <!-- SECTION 3: 4 CORE CAPABILITIES + 10 BELGRADE AI ROLEPLAY STAGE -->
+    <section id="venues" class="venues-section">
+      <div class="wrap">
+        <div class="cap-row" data-reveal>
+          <div class="cap-tile">
+            <h3 data-i18n="cap0Title">100% repülőgép mód</h3>
+            <p data-i18n="cap0Desc">Minden lecke, 1 288 példamondat és a 9 000+ MP3 hang fájlként a telefonodon fut, mobilnet nélkül.</p>
+          </div>
+          <div class="cap-tile">
+            <h3 data-i18n="cap1Title">30 Azbuka + Cirill ⇄ Latin</h3>
+            <p data-i18n="cap1Desc">5 modulos cirill gyorstréner hamis barát betűkkel, egy kattintásos írásmódváltással minden gyakorlatnál.</p>
+          </div>
+          <div class="cap-tile">
+            <h3 data-i18n="cap2Title">7 Padeži eset + szó-súgók</h3>
+            <p data-i18n="cap2Desc">56 célzott esetragozási feladat, 667 főnév ragozása és 2 520 beszélt nyelvi szó-súgó közvetlenül a mondatokban.</p>
+          </div>
+          <div class="cap-tile">
+            <h3 data-i18n="cap3Title">64 kérdéses szintfelmérő</h3>
+            <p data-i18n="cap3Desc">4 ágú diagnosztikai teszt kezdőtől B2-ig, plusz napi 5 ingyenes Gemini AI szerepjáték üzenet.</p>
+          </div>
+        </div>
+
+        <div class="venues-split" data-reveal>
+          <div class="venues-left">
+            <h2 class="section-title" data-i18n="venuesHeading">10 belgrádi AI helyszín</h2>
+            <p class="section-sub" data-i18n="venuesSub">
+              Gyakorolj pincérrel, pékkel, taxissal vagy gyógyszerésszel 3 küldetésen át Gemini AI-val és offline döntési fával.
+            </p>
+
+            <div class="venue-chips" id="venues-board" role="tablist" aria-label="Belgrádi helyszínek">
+              <button type="button" class="venue-chip is-open" data-venue="0" role="tab" aria-selected="true"><span data-i18n="v0Name">Skadarlija Kávézó</span><small>Marko · A1</small></button>
+              <button type="button" class="venue-chip" data-venue="1" role="tab" aria-selected="false"><span data-i18n="v1Name">Dorćol Pékség</span><small>Vesna · A1</small></button>
+              <button type="button" class="venue-chip" data-venue="2" role="tab" aria-selected="false"><span data-i18n="v2Name">Kalenić Piac</span><small>Dragan · A2</small></button>
+              <button type="button" class="venue-chip" data-venue="3" role="tab" aria-selected="false"><span data-i18n="v3Name">Hotel Moskva</span><small>Stefan · A2</small></button>
+              <button type="button" class="venue-chip" data-venue="4" role="tab" aria-selected="false"><span data-i18n="v4Name">Belgrádi Taxi</span><small>Nemanja · A1</small></button>
+              <button type="button" class="venue-chip" data-venue="5" role="tab" aria-selected="false"><span data-i18n="v5Name">Dorćol Gyógyszertár</span><small>Jelena · A1</small></button>
+              <button type="button" class="venue-chip" data-venue="6" role="tab" aria-selected="false"><span data-i18n="v6Name">Skadarlija Étterem</span><small>Goran · A2</small></button>
+              <button type="button" class="venue-chip" data-venue="7" role="tab" aria-selected="false"><span data-i18n="v7Name">BAS Buszpályaudvar</span><small>Milica · A1</small></button>
+              <button type="button" class="venue-chip" data-venue="8" role="tab" aria-selected="false"><span data-i18n="v8Name">Knez Mihailova Butik</span><small>Ana · A2</small></button>
+              <button type="button" class="venue-chip" data-venue="9" role="tab" aria-selected="false"><span data-i18n="v9Name">Kalemegdan Turistainfó</span><small>Luka · A1</small></button>
+            </div>
+          </div>
+
+          <!-- CLEAN LIVE AI CHAT PREVIEW CARD -->
+          <div class="venue-preview" id="venue-preview" data-ui>
+            <div class="chat-top">
+              <img src="assets/img/branko_coffee.png" alt="Branko" width="44" height="44" class="chat-avatar">
               <div>
-                <strong data-i18n="studioTitle">Élő hangstúdió</strong>
-                <span data-i18n="studioSub">Kattints és hallgasd meg Brankót</span>
+                <strong id="vp-title">Skadarlija Kávézó · Marko</strong>
+                <span id="vp-badge">A1 · 3 küldetés</span>
               </div>
             </div>
-            <div class="app-toggles">
-              <button type="button" class="ui-chip is-active" id="script-toggle" aria-pressed="false">
-                <span id="script-toggle-label">Latinica ⇄ Ћирилица</span>
-              </button>
-              <button type="button" class="ui-chip" id="speed-toggle" aria-pressed="false">
-                <span id="speed-toggle-label">1.0×</span>
-              </button>
+            <div class="chat-bubbles" id="vp-bubbles">
+              <div class="bubble npc" id="vp-npc">Dobar dan! Izvolite, šta želite da popijete?</div>
+              <div class="bubble user" id="vp-user">Molim vas jednu kafu sa mlekom i kiselu vodu!</div>
             </div>
-          </div>
-
-          <div class="phrase-list" id="phrase-list">
-            <button type="button" class="phrase-row is-playing" data-phrase="0">
-              <span class="phrase-play" aria-hidden="true">
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
-              </span>
-              <span class="phrase-text">
-                <span class="phrase-sr" data-lat="Zdravo!" data-cyr="Здраво!">Zdravo!</span>
-                <span class="phrase-tr" data-i18n="p0Tr">Szia!</span>
-              </span>
-              <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-            </button>
-
-            <button type="button" class="phrase-row" data-phrase="1">
-              <span class="phrase-play" aria-hidden="true">
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
-              </span>
-              <span class="phrase-text">
-                <span class="phrase-sr" data-lat="Može jedna kafa sa mlekom, molim vas?" data-cyr="Може једна кафа са млеком, молим вас?">Može jedna kafa sa mlekom, molim vas?</span>
-                <span class="phrase-tr" data-i18n="p1Tr">Kaphatok egy tejeskávét, kérem?</span>
-              </span>
-              <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-            </button>
-
-            <button type="button" class="phrase-row" data-phrase="2">
-              <span class="phrase-play" aria-hidden="true">
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
-              </span>
-              <span class="phrase-text">
-                <span class="phrase-sr" data-lat="Dobar dan, može burek sa mesom?" data-cyr="Добар дан, може бурек са месом?">Dobar dan, može burek sa mesom?</span>
-                <span class="phrase-tr" data-i18n="p2Tr">Jó napot, kérhetek egy húsos burekot?</span>
-              </span>
-              <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-            </button>
-
-            <button type="button" class="phrase-row" data-phrase="3">
-              <span class="phrase-play" aria-hidden="true">
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
-              </span>
-              <span class="phrase-text">
-                <span class="phrase-sr" data-lat="Koliko košta?" data-cyr="Колико кошта?">Koliko košta?</span>
-                <span class="phrase-tr" data-i18n="p3Tr">Mennyibe kerül?</span>
-              </span>
-              <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-            </button>
-
-            <button type="button" class="phrase-row" data-phrase="4">
-              <span class="phrase-play" aria-hidden="true">
-                <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5L13 8L4 13.5V2.5Z"/></svg>
-              </span>
-              <span class="phrase-text">
-                <span class="phrase-sr" data-lat="Beograd je glavni grad Srbije." data-cyr="Београд је главни град Србије.">Beograd je glavni grad Srbije.</span>
-                <span class="phrase-tr" data-i18n="p4Tr">Belgrád Szerbia fővárosa.</span>
-              </span>
-              <span class="eq-bars" aria-hidden="true"><i></i><i></i><i></i></span>
-            </button>
-          </div>
-
-          <div class="hero-quiz">
-            <img src="assets/img/branko_coffee.png" alt="Branko kávéval" class="quiz-branko" id="quiz-branko" width="56" height="56">
-            <div class="quiz-right">
-              <div class="quiz-q-row">
-                <span class="quiz-label" data-i18n="quizMiniPrompt">Mit jelent: „burek sa mesom”?</span>
-                <span class="quiz-feedback" id="quiz-feedback" aria-live="polite"></span>
-              </div>
-              <div class="quiz-btns">
-                <button type="button" class="quiz-chip" data-correct="false" data-i18n="quizChip1">Hideg víz</button>
-                <button type="button" class="quiz-chip" data-correct="true" data-i18n="quizChip2">Húsos burek</button>
-                <button type="button" class="quiz-chip" data-correct="false" data-i18n="quizChip3">Fekete kávé</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="audio-status" id="audio-status" aria-live="polite" data-i18n="audioHint">
-            Kattints bármelyik sorra a valódi Branko hanghoz.
-          </div>
-          <noscript>
-            <audio controls src="assets/audio/tok_moze_jedna_kafa_sa_mlekom_molim_vas.mp3"></audio>
-          </noscript>
-        </aside>
-      </div>
-    </section>
-
-    <!-- KINETIC MARQUEE BAND -->
-    <div class="marquee-band" aria-hidden="true">
-      <div class="marquee-track" id="marquee-track">
-        <span>BESZÉLJ SZERBÜL · БРАВО · 40 EGYSÉG · 1 140 LECKE · LATINICA ⇄ ЋИРИЛИЦА · 10 BELGRÁDI AI HELYSZÍN · OFFLINE A1–B2 · 1 289 SZÓ · </span>
-        <span>BESZÉLJ SZERBÜL · БРАВО · 40 EGYSÉG · 1 140 LECKE · LATINICA ⇄ ЋИРИЛИЦА · 10 BELGRÁDI AI HELYSZÍN · OFFLINE A1–B2 · 1 289 SZÓ · </span>
-      </div>
-    </div>
-
-    <!-- SECTION 1: SIDEWAYS SCROLL GALLERY — 10 Serbian Landscapes with Label Strips -->
-    <section id="regions" class="gallery-section">
-      <div class="gallery-stage">
-        <div class="wrap gallery-head">
-          <h2 class="section-title" data-lines data-i18n="regionsHeading">NEGYVEN EGYSÉG SZERBIÁN ÁT</h2>
-          <p class="gallery-sub" data-i18n="regionsSub">
-            Minden negyedik egység új szerb tájegységbe visz el Belgrádtól Niš erődjéig. Görgess végig rajtuk!
-          </p>
-        </div>
-
-        <ul class="gallery-track" id="gallery-track">
-          <li class="region-tile" data-idx="0">
-            <img src="assets/img/regions/belgrade-kalemegdan.webp" alt="Belgrád I: Kalemegdan" width="640" height="400" loading="lazy">
-            <div class="tile-strip tone-a">
-              <div class="strip-top"><span>A1</span><span>01–04</span><span>Kalemegdan</span></div>
-              <strong class="strip-sr" data-lat="Beograd: Kalemegdan" data-cyr="Београд: Калемегдан">Beograd: Kalemegdan</strong>
-              <span class="strip-desc" data-i18n="r0Desc">Köszönések, kávézó, számok</span>
-            </div>
-          </li>
-
-          <li class="region-tile" data-idx="1">
-            <img src="assets/img/regions/belgrade-saint-sava.webp" alt="Belgrád II: Szent Száva" width="640" height="400" loading="lazy">
-            <div class="tile-strip tone-b">
-              <div class="strip-top"><span>A1</span><span>05–08</span><span>Vračar</span></div>
-              <strong class="strip-sr" data-lat="Hram Svetog Save" data-cyr="Храм Светог Саве">Hram Svetog Save</strong>
-              <span class="strip-desc" data-i18n="r1Desc">Család, időpontok, étterem</span>
-            </div>
-          </li>
-
-          <li class="region-tile" data-idx="2">
-            <img src="assets/img/regions/novi-sad-sunset.webp" alt="Vajdaság I: Újvidék" width="640" height="400" loading="lazy">
-            <div class="tile-strip tone-c">
-              <div class="strip-top"><span>A1–A2</span><span>09–12</span><span>Újvidék</span></div>
-              <strong class="strip-sr" data-lat="Petrovaradin" data-cyr="Петроварадин">Petrovaradin</strong>
-              <span class="strip-desc" data-i18n="r2Desc">Közlekedés, múlt idő (Perfekat)</span>
-            </div>
-          </li>
-
-          <li class="region-tile" data-idx="3">
-            <img src="assets/img/regions/subotica-palic.webp" alt="Vajdaság II: Szabadka" width="640" height="400" loading="lazy">
-            <div class="tile-strip tone-a">
-              <div class="strip-top"><span>A2</span><span>13–16</span><span>Szabadka</span></div>
-              <strong class="strip-sr" data-lat="Subotica i Palić" data-cyr="Суботица и Палић">Subotica i Palić</strong>
-              <span class="strip-desc" data-i18n="r3Desc">Piacozás, árak, melléknevek</span>
-            </div>
-          </li>
-
-          <li class="region-tile" data-idx="4">
-            <img src="assets/img/regions/drina-tara.webp" alt="Nyugat-Szerbia I: Drina és Tara" width="640" height="400" loading="lazy">
-            <div class="tile-strip tone-b">
-              <div class="strip-top"><span>A2</span><span>17–20</span><span>Drina</span></div>
-              <strong class="strip-sr" data-lat="Drina i Tara" data-cyr="Дрина и Тара">Drina i Tara</strong>
-              <span class="strip-desc" data-i18n="r4Desc">Utazás, szállás, jövő idő (Futur)</span>
-            </div>
-          </li>
-
-          <li class="region-tile" data-idx="5">
-            <img src="assets/img/regions/zlatibor-night.webp" alt="Nyugat-Szerbia II: Zlatibor" width="640" height="400" loading="lazy">
-            <div class="tile-strip tone-c">
-              <div class="strip-top"><span>B1</span><span>21–24</span><span>Zlatibor</span></div>
-              <strong class="strip-sr" data-lat="Zlatibor visovi" data-cyr="Златибор висови">Zlatibor visovi</strong>
-              <span class="strip-desc" data-i18n="r5Desc">Vélemény, egészség, történetek</span>
-            </div>
-          </li>
-
-          <li class="region-tile" data-idx="6">
-            <img src="assets/img/regions/uvac-canyon.webp" alt="Nyugat-Szerbia III: Uvac-kanyon" width="640" height="400" loading="lazy">
-            <div class="tile-strip tone-a">
-              <div class="strip-top"><span>B1</span><span>25–28</span><span>Uvac</span></div>
-              <strong class="strip-sr" data-lat="Kanjon Uvca" data-cyr="Кањон Увца">Kanjon Uvca</strong>
-              <span class="strip-desc" data-i18n="r6Desc">Munka, ügyintézés, mind a 7 eset</span>
-            </div>
-          </li>
-
-          <li class="region-tile" data-idx="7">
-            <img src="assets/img/regions/golubac-fortress.webp" alt="Kelet-Szerbia: Galambóc" width="640" height="400" loading="lazy">
-            <div class="tile-strip tone-b">
-              <div class="strip-top"><span>B1–B2</span><span>29–32</span><span>Galambóc</span></div>
-              <strong class="strip-sr" data-lat="Golubac i Đerdap" data-cyr="Голубац и Ђердап">Golubac i Đerdap</strong>
-              <span class="strip-desc" data-i18n="r7Desc">Feltételes mód és igepárok</span>
-            </div>
-          </li>
-
-          <li class="region-tile" data-idx="8">
-            <img src="assets/img/regions/djavolja-varos.webp" alt="Dél-Szerbia I: Đavolja Varoš" width="640" height="400" loading="lazy">
-            <div class="tile-strip tone-c">
-              <div class="strip-top"><span>B2</span><span>33–36</span><span>Radan</span></div>
-              <strong class="strip-sr" data-lat="Đavolja Varoš" data-cyr="Ђавоља Варош">Đavolja Varoš</strong>
-              <span class="strip-desc" data-i18n="r8Desc">Viták, sajtóhírek, idiómák</span>
-            </div>
-          </li>
-
-          <li class="region-tile" data-idx="9">
-            <img src="assets/img/regions/nis-fortress.webp" alt="Dél-Szerbia II: Niš erődje" width="640" height="400" loading="lazy">
-            <div class="tile-strip tone-a">
-              <div class="strip-top"><span>B2</span><span>37–40</span><span>Niš</span></div>
-              <strong class="strip-sr" data-lat="Niška tvrđava" data-cyr="Нишка тврђава">Niška tvrđava</strong>
-              <span class="strip-desc" data-i18n="r9Desc">Beszélt szleng és klitikum-szórend</span>
-            </div>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- SECTION 2: STICKY LIVE PRODUCT SHOWCASE (Fixed output left + Scroll-reactive chapters right) -->
-    <section id="features" class="sticky-showcase">
-      <div class="wrap showcase-grid">
-        <div class="showcase-left">
-          <div class="showcase-stage" data-ui id="showcase-stage" data-mode="0">
-            <!-- Mode 0: Offline & Audio -->
-            <div class="stage-pane is-active" data-pane="0">
-              <div class="pane-head">
-                <img src="assets/img/branko_explorer.png" alt="Branko felfedező" width="76" height="76">
-                <div>
-                  <span class="pane-tag" data-i18n="pane0Tag">100% repülőgép mód</span>
-                  <h3 data-i18n="pane0Title">Zsebre vágott stúdió</h3>
-                </div>
-              </div>
-              <div class="pane-stats-grid">
-                <div class="pane-stat"><strong>40</strong><span data-i18n="mUnits">egység</span></div>
-                <div class="pane-stat"><strong>260</strong><span data-i18n="mNodes">csomópont</span></div>
-                <div class="pane-stat"><strong>1 140</strong><span data-i18n="mLessons">lecke</span></div>
-                <div class="pane-stat"><strong>9 000+</strong><span data-i18n="mVoices">MP3 hang</span></div>
-              </div>
-              <p class="pane-note" data-i18n="pane0Foot">
-                Nincs szükség roamingra a határon: minden lecke, teszt és kiejtési fájl helyben fut.
-              </p>
-            </div>
-
-            <!-- Mode 1: Azbuka & Dual Script -->
-            <div class="stage-pane" data-pane="1">
-              <div class="pane-head">
-                <img src="assets/img/branko_azbuka_master.png" alt="Branko Azbuka mester" width="76" height="76">
-                <div>
-                  <span class="pane-tag" data-i18n="pane1Tag">30 cirill betű · 5 modul</span>
-                  <h3 data-i18n="pane1Title">Azbuka hamis barátok</h3>
-                </div>
-              </div>
-              <div class="pane-azbuka">
-                <div class="az-cell"><strong>В</strong><span>V</span></div>
-                <div class="az-cell"><strong>Н</strong><span>N</span></div>
-                <div class="az-cell"><strong>Р</strong><span>R</span></div>
-                <div class="az-cell"><strong>С</strong><span>S</span></div>
-                <div class="az-cell"><strong>Х</strong><span>H</span></div>
-                <div class="az-cell"><strong>Ђ</strong><span>Đ</span></div>
-              </div>
-              <p class="pane-note" data-i18n="pane1Foot">
-                Egyetlen érintéssel válthatsz latin és cirill írásmód között bármelyik leckében.
-              </p>
-            </div>
-
-            <!-- Mode 2: 7 Cases Padezi & 1289 Lexicon -->
-            <div class="stage-pane" data-pane="2">
-              <div class="pane-head">
-                <img src="assets/img/branko_padezi_sage.png" alt="Branko Padeži bölcs" width="76" height="76">
-                <div>
-                  <span class="pane-tag" data-i18n="pane2Tag">7 eset · 56 gyakorlat</span>
-                  <h3 data-i18n="pane2Title">Padeži és 1 289 szó</h3>
-                </div>
-              </div>
-              <div class="pane-cases">
-                <div class="case-row"><strong>Nominativ</strong><span>Ko? Šta? (Ki? Mi?)</span></div>
-                <div class="case-row"><strong>Genitiv</strong><span>Koga? Čega? (Kitől? Mitől?)</span></div>
-                <div class="case-row"><strong>Akuzativ</strong><span>Koga? Šta? (Kit? Mit?)</span></div>
-                <div class="case-row"><strong>Instrumental</strong><span>S kim? Čime? (Kivel? Mivel?)</span></div>
-              </div>
-              <p class="pane-note" data-i18n="pane2Foot">
-                1 289 szótári szó, 667 ragozott főnév, 1 288 példamondat és 2 520 beszélt szó-súgó.
-              </p>
-            </div>
-
-            <!-- Mode 3: 10 AI Venues & 25 Branko Wardrobe -->
-            <div class="stage-pane" data-pane="3">
-              <div class="pane-head">
-                <img src="assets/img/branko_royal.png" alt="Királyi Branko" width="76" height="76">
-                <div>
-                  <span class="pane-tag" data-i18n="pane3Tag">10 belgrádi AI helyszín · 25 Branko</span>
-                  <h3 data-i18n="pane3Title">Élő párbeszédek</h3>
-                </div>
-              </div>
-              <div class="pane-chat">
-                <div class="chat-bubble them" data-lat="Marko: Dobar dan! Šta želite da popijete?" data-cyr="Марко: Добар дан! Шта желите да попијете?">
-                  Marko: Dobar dan! Šta želite da popijete?
-                </div>
-                <div class="chat-bubble you" data-lat="Dobar dan! Molim vas jednu kafu sa mlekom." data-cyr="Добар дан! Молим вас једну кафу са млеком.">
-                  Dobar dan! Molim vas jednu kafu sa mlekom.
-                </div>
-              </div>
-              <p class="pane-note" data-i18n="pane3Foot">
-                Gemini AI nyelvtani elemzés és 25 választható Branko póz a teljesítményeidért.
-              </p>
+            <div class="chat-missions" id="vp-missions">
+              <span class="mission-pill" id="vp-m1">Tejeskávé rendelése</span>
+              <span class="mission-pill" id="vp-m2">Ásványvíz kérése</span>
+              <span class="mission-pill" id="vp-m3">Számla kérése</span>
             </div>
           </div>
         </div>
-
-        <div class="showcase-right">
-          <h2 class="section-title" data-lines data-i18n="featuresHeading">VALÓDI BESZÉDRE</h2>
-
-          <ol class="chapters-list" id="chapters-list">
-            <li class="chapter-item is-active" data-chapter="0">
-              <h3 data-i18n="ch0Title">Repülőgép üzemmód, nulla roaming</h3>
-              <p data-i18n="ch0Desc">
-                Mind az 1 140 lecke, az 1 289 szótári szó, az 1 288 példamondat és a 9 000+ MP3 hang a telefonodon fut, így offline és internet nélkül is tanulhatsz.
-              </p>
-            </li>
-
-            <li class="chapter-item" data-chapter="1">
-              <h3 data-i18n="ch1Title">Két egyenrangú írásmód és Azbuka</h3>
-              <p data-i18n="ch1Desc">
-                Tanulj latin betűkkel vagy cirillül: egy kattintással válthatsz, az 5 modulos Azbuka gyorstréner pedig a hamis barát betűkre is felkészít.
-              </p>
-            </li>
-
-            <li class="chapter-item" data-chapter="2">
-              <h3 data-i18n="ch2Title">A 7 szerb eset és élő szó-súgók</h3>
-              <p data-i18n="ch2Desc">
-                56 célzott Padeži esetragozási gyakorlat, ragozott főnevek, 0.7× lassított hang és 2 520 beszélt nyelvi szó-súgó közvetlenül a mondatokban.
-              </p>
-            </li>
-
-            <li class="chapter-item" data-chapter="3">
-              <h3 data-i18n="ch3Title">10 belgrádi AI helyszín és 64 kérdéses felmérő</h3>
-              <p data-i18n="ch3Desc">
-                Beszélgess pincérrel, pékkel, taxissal vagy gyógyszerésszel napi 5 ingyenes AI üzenettel, plusz offline döntési fával.
-              </p>
-            </li>
-          </ol>
-        </div>
       </div>
     </section>
 
-    <!-- SECTION 3: 10 AI ROLEPLAY VENUES BOARD (Rows as a board) -->
-    <section id="venues" class="board-section">
-      <div class="wrap board-head">
-        <h2 class="section-title" data-lines data-i18n="venuesHeading">TÍZ BELGRÁDI HELYSZÍN</h2>
-        <p class="board-sub" data-i18n="venuesSub">
-          Kattints bármelyik szerepjátékra a szerb nyitómondat és a küldetések megtekintéséhez.
-        </p>
-      </div>
-
-      <div class="board-list" data-ui id="venues-board">
-        <button type="button" class="board-row is-open" data-venue="0">
-          <span class="b-name" data-i18n="v0Name">Skadarlija Kávézó</span>
-          <span class="b-char">Marko</span>
-          <span class="b-level">A1</span>
-          <span class="b-detail" data-lat="„Dobar dan! Izvolite, šta želite da popijete?” · Tejeskávé, ásványvíz, számla kérése." data-cyr="„Добар дан! Изволите, шта желите да попијете?” · Tejeskávé, ásványvíz, számla kérése.">
-            „Dobar dan! Izvolite, šta želite da popijete?” · Tejeskávé, ásványvíz, számla kérése.
-          </span>
-        </button>
-
-        <button type="button" class="board-row" data-venue="1">
-          <span class="b-name" data-i18n="v1Name">Dorćol Pékség (Pekara)</span>
-          <span class="b-char">Vesna</span>
-          <span class="b-level">A1</span>
-          <span class="b-detail" data-lat="„Izvolite, sveže je iz rerne!” · Sajtos és húsos burek, joghurt, fizetés." data-cyr="„Изволите, свеже је из рерне!” · Sajtos és húsos burek, joghurt, fizetés.">
-            „Izvolite, sveže je iz rerne!” · Sajtos és húsos burek, joghurt, fizetés.
-          </span>
-        </button>
-
-        <button type="button" class="board-row" data-venue="2">
-          <span class="b-name" data-i18n="v2Name">Kalenić Piac</span>
-          <span class="b-char">Dragan</span>
-          <span class="b-level">A2</span>
-          <span class="b-detail" data-lat="„Domaći paradajz, dvesta dinara kilo!” · Alkudozás, mennyiségek és kilogrammok." data-cyr="„Домаћи парадајз, двеста динара кило!” · Alkudozás, mennyiségek és kilogrammok.">
-            „Domaći paradajz, dvesta dinara kilo!” · Alkudozás, mennyiségek és kilogrammok.
-          </span>
-        </button>
-
-        <button type="button" class="board-row" data-venue="3">
-          <span class="b-name" data-i18n="v3Name">Hotel Moskva Recepció</span>
-          <span class="b-char">Stefan</span>
-          <span class="b-level">A2</span>
-          <span class="b-detail" data-lat="„Dobro došli u Beograd! Imate rezervaciju?” · Szobakulcs, Wi-Fi és reggeli." data-cyr="„Добро дошли у Београд! Имате резервацију?” · Szobakulcs, Wi-Fi és reggeli.">
-            „Dobro došli u Beograd! Imate rezervaciju?” · Szobakulcs, Wi-Fi és reggeli.
-          </span>
-        </button>
-
-        <button type="button" class="board-row" data-venue="4">
-          <span class="b-name" data-i18n="v4Name">Belgrádi Taxi</span>
-          <span class="b-char">Nemanja</span>
-          <span class="b-level">A1</span>
-          <span class="b-detail" data-lat="„Dobar dan! Gde idemo danas?” · Úticél, érkezési idő, kártyás vagy készpénzes fizetés." data-cyr="„Добар дан! Где идемо данас?” · Úticél, érkezési idő, kártyás vagy készpénzes fizetés.">
-            „Dobar dan! Gde idemo danas?” · Úticél, érkezési idő, kártyás vagy készpénzes fizetés.
-          </span>
-        </button>
-
-        <button type="button" class="board-row" data-venue="5">
-          <span class="b-name" data-i18n="v5Name">Dorćol Gyógyszertár</span>
-          <span class="b-char">Jelena</span>
-          <span class="b-level">A1</span>
-          <span class="b-detail" data-lat="„Izvolite, kako mogu da pomognem?” · Tünetek leírása, adagolás, gyors tanács." data-cyr="„Изволите, како могу да помогнем?” · Tünetek leírása, adagolás, gyors tanács.">
-            „Izvolite, kako mogu да помогнем?” · Tünetek leírása, adagolás, gyors tanács.
-          </span>
-        </button>
-
-        <button type="button" class="board-row" data-venue="6">
-          <span class="b-name" data-i18n="v6Name">Skadarlija Étterem</span>
-          <span class="b-char">Goran</span>
-          <span class="b-level">A2</span>
-          <span class="b-detail" data-lat="„Dobro veče! Imamo sveže ćevape.” · Asztalfoglalás, főétel és ajánlat kérése." data-cyr="„Добро вече! Имамо свеже ћевапе.” · Asztalfoglalás, főétel és ajánlat kérése.">
-            „Dobro veče! Imamo sveže ćevape.” · Asztalfoglalás, főétel és ajánlat kérése.
-          </span>
-        </button>
-
-        <button type="button" class="board-row" data-venue="7">
-          <span class="b-name" data-i18n="v7Name">BAS Buszpályaudvar</span>
-          <span class="b-char">Milica</span>
-          <span class="b-level">A1</span>
-          <span class="b-detail" data-lat="„Sledeći autobus za Novi Sad kreće u tri.” · Menetjegy, peron és indulási idő." data-cyr="„Следећи аутобус за Нови Сад креће у три.” · Menetjegy, peron és indulási idő.">
-            „Sledeći autobus za Novi Sad kreće u tri.” · Menetjegy, peron és indulási idő.
-          </span>
-        </button>
-
-        <button type="button" class="board-row" data-venue="8">
-          <span class="b-name" data-i18n="v8Name">Knez Mihailova Butik</span>
-          <span class="b-char">Ana</span>
-          <span class="b-level">A2</span>
-          <span class="b-detail" data-lat="„Tražite li određenu veličinu ili boju?” · Méret, szín, próba és fizetés." data-cyr="„Тражите ли одређену величину или боју?” · Méret, szín, próba és fizetés.">
-            „Tražite li određenu veličinu ili boju?” · Méret, szín, próba és fizetés.
-          </span>
-        </button>
-
-        <button type="button" class="board-row" data-venue="9">
-          <span class="b-name" data-i18n="v9Name">Kalemegdan Turistainfó</span>
-          <span class="b-char">Luka</span>
-          <span class="b-level">A1</span>
-          <span class="b-detail" data-lat="„Evo mape tvrđave i centra grada!” · Útvonal, nyitvatartás és látnivalók." data-cyr="„Ево мапе тврђаве и центра града!” · Útvonal, nyitvatartás és látnivalók.">
-            „Еvo mape tvrđave i centra grada!” · Útvonal, nyitvatartás és látnivalók.
-          </span>
-        </button>
-      </div>
-    </section>
-
-    <!-- SECTION 4: PRICING — Clean architectural two-column offer -->
+    <!-- SECTION 4: CLEAN PRICING (CALM DARK COMPARISON) -->
     <section id="pricing" class="pricing-section">
-      <div class="wrap pricing-head">
-        <h2 class="section-title" data-lines data-i18n="pricingHeading">INGYEN VÉGIGJÁTSZHATÓ</h2>
-        <p class="pricing-sub" data-i18n="pricingSub">
-          Minden tananyag és hanganyag ingyenes, hirdetések nélkül. A PRO csak az extrákat nyitja.
-        </p>
-      </div>
-
-      <div class="wrap pricing-columns">
-        <article class="plan-card plan-free" data-reveal>
-          <div class="plan-header">
-            <h3 class="plan-title" data-i18n="planFreeName">Ingyenes</h3>
-            <div class="plan-figure">
-              <strong data-i18n="planFreePrice">0 Ft</strong>
-              <span data-i18n="planFreePeriod">örökre</span>
-            </div>
-          </div>
-          <p class="plan-copy" data-i18n="planFreeDesc">
-            Teljes A1-B2 tananyag: mind a 40 egység, 1 140 lecke, 1 289 szó, 1 288 példamondat, 9 000+ offline hang, Azbuka és Padeži trénerek, napi 5 AI üzenet és nulla reklám.
+      <div class="wrap">
+        <div class="pricing-head" data-reveal>
+          <h2 class="section-title" data-i18n="pricingHeading">Ingyen végigjátszható</h2>
+          <p class="section-sub" data-i18n="pricingSub">
+            Mind a 40 egység, 1 140 lecke és a 9 000+ hang ingyenes, nulla reklámmal. A PRO csak az extrákat nyitja.
           </p>
-          <a
-            href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-ink"
-            data-i18n="planFreeCta"
-          >Letöltés ingyen</a>
-        </article>
+        </div>
 
-        <article class="plan-card plan-pro" data-reveal>
-          <div class="plan-header">
-            <h3 class="plan-title" data-i18n="planProName">Serbio PRO</h3>
-            <div class="plan-figure">
-              <strong data-i18n="planProPrice">18 990 Ft</strong>
-              <span data-i18n="planProPeriod">/ év (~1 580 Ft/hó)</span>
+        <div class="pricing-grid" data-reveal>
+          <article class="plan-card plan-free">
+            <div class="plan-top">
+              <span class="plan-label" data-i18n="freeLabel">Ingyenes</span>
+              <div class="plan-price">
+                <strong data-i18n="freePrice">0 Ft</strong>
+                <span data-i18n="freePeriod">örökre</span>
+              </div>
             </div>
-          </div>
-          <p class="plan-copy" data-i18n="planProDesc">
-            7 napos ingyenes próba: korlátlan Gemini AI szerepjáték mind a 10 belgrádi helyszínen, mélyreható AI nyelvtani elemzés, végtelen szív, mind a 25 Branko kinézet és arany PRO jelvény. Havi 3 190 Ft és örökös 31 990 Ft csomag is elérhető.
-          </p>
-          <a
-            href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="btn btn-dark"
-            data-i18n="planProCta"
-          >Indulás PRO-val</a>
-        </article>
+
+            <ul class="plan-list">
+              <li data-i18n="freeLi1">Mind a 40 egység (A1–B2), 260 csomópont és 1 140 lecke</li>
+              <li data-i18n="freeLi2">Teljes 1 289 szótári szó, 9 000+ hang és offline mód</li>
+              <li data-i18n="freeLi3">30 betűs Azbuka és 7 esetű Padeži gyorstrénerek</li>
+              <li data-i18n="freeLi4">Napi 5 ingyenes Gemini AI szerepjáték üzenet + offline fa</li>
+              <li data-i18n="freeLi5">14 Branko kinézet (8 ingyenes + 6 mérföldkő) és nulla reklám</li>
+            </ul>
+
+            <a href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio" target="_blank" rel="noopener noreferrer" class="btn btn-surface" data-i18n="freeCta">Letöltés ingyen</a>
+          </article>
+
+          <article class="plan-card plan-pro">
+            <div class="plan-top">
+              <span class="plan-label pro-label" data-i18n="proLabel">Serbio PRO</span>
+              <div class="plan-price">
+                <strong data-i18n="proPrice">18 990 Ft</strong>
+                <span data-i18n="proPeriod">/ év (~1 580 Ft/hó · 7 nap ingyen)</span>
+              </div>
+            </div>
+
+            <ul class="plan-list">
+              <li data-i18n="proLi1">Korlátlan Gemini AI szerepjáték mind a 10 belgrádi helyszínen</li>
+              <li data-i18n="proLi2">Részletes AI nyelvtani hibaelemzés lecke közben</li>
+              <li data-i18n="proLi3">Végtelen szív megszakítás nélküli gyakorláshoz</li>
+              <li data-i18n="proLi4">Mind a 25 Branko ruhatár kinézet (+11 PRO) és arany jelvény</li>
+              <li data-i18n="proLi5">Havi (3 190 Ft) vagy örökös (31 990 Ft) csomag is elérhető</li>
+            </ul>
+
+            <a href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="proCta">Indulás 7 nap ingyen</a>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- SECTION 5: FAQ — Sticky heading + Smooth animated accordion tiles -->
+    <!-- SECTION 5: CLEAN FAQ -->
     <section id="faq" class="faq-section">
       <div class="wrap faq-grid">
-        <div class="faq-left">
-          <h2 class="section-title" data-lines data-i18n="faqTitle">GYAKORI KÉRDÉSEK</h2>
-          <img src="assets/img/branko_reading.png" alt="Branko olvas" class="faq-branko" width="140" height="140" loading="lazy">
+        <div class="faq-left" data-reveal>
+          <h2 class="section-title" data-i18n="faqHeading">Gyakori kérdések</h2>
+          <p class="section-sub" data-i18n="faqSub">Minden, amit az indulás előtt érdemes tudni a Serbióról.</p>
+          <img src="assets/img/branko_reading.png" alt="Olvasó Branko" width="112" height="112" loading="lazy" class="faq-branko">
         </div>
 
-        <div class="faq-tiles">
-          <details class="faq-tile" name="serbio-faq" open>
+        <div class="faq-list" data-reveal>
+          <details class="faq-item" name="serbio-faq" open>
             <summary>
               <span data-i18n="faq1Q">Tényleg működik internet és mobilnet nélkül?</span>
-              <span class="plus-icon" aria-hidden="true"></span>
+              <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-ans">
-              <div>
-                <p data-i18n="faq1A">
-                  Igen. Mind az 1 140 lecke, az 1 289 szótári szó, az 1 288 példamondat, a 9 000+ előre felvett szerb MP3 hang, az Azbuka és Padeži trénerek, valamint a szabályalapú nyelvtani magyarázatok is a készülékeden futnak repülőgép üzemmódban.
-                </p>
-              </div>
-            </div>
+            <div class="faq-ans"><div><p data-i18n="faq1A">Igen. Mind az 1 140 lecke, az 1 289 szótári szó, az 1 288 példamondat, a 9 000+ előre felvett szerb MP3 hang, az Azbuka és Padeži trénerek, valamint a szabályalapú nyelvtani magyarázatok is helyben, repülőgép üzemmódban futnak.</p></div></div>
           </details>
 
-          <details class="faq-tile" name="serbio-faq">
+          <details class="faq-item" name="serbio-faq">
             <summary>
               <span data-i18n="faq2Q">Meg kell tanulnom a cirill betűket az induláshoz?</span>
-              <span class="plus-icon" aria-hidden="true"></span>
+              <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-ans">
-              <div>
-                <p data-i18n="faq2A">
-                  Nem kötelező, mert az alkalmazásban bármikor egyetlen koppintással válthatsz latin és cirill írásmód között. Ha viszont meg szeretnéd tanulni, az 5 modulos Azbuka gyorstréner pár nap alatt magabiztossá tesz.
-                </p>
-              </div>
-            </div>
+            <div class="faq-ans"><div><p data-i18n="faq2A">Nem kötelező. A felső sávban egyetlen koppintással válthatsz latin és cirill írásmód között bármikor, amikor pedig kedved van hozzá, az 5 modulos Azbuka gyorstréner megtanítja mind a 30 betűt.</p></div></div>
           </details>
 
-          <details class="faq-tile" name="serbio-faq">
+          <details class="faq-item" name="serbio-faq">
             <summary>
               <span data-i18n="faq3Q">Mi van, ha már tudok egy kicsit szerbül?</span>
-              <span class="plus-icon" aria-hidden="true"></span>
+              <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-ans">
-              <div>
-                <p data-i18n="faq3A">
-                  A 64 kérdéses, 4 ágú diagnosztikai szintfelmérő teszttel pontosan felmérjük a tudásodat A1-től B2-ig, és rögtön a neked megfelelő egységnél kapcsolódhatsz be.
-                </p>
-              </div>
-            </div>
+            <div class="faq-ans"><div><p data-i18n="faq3A">Indításkor elvégezheted a 4 ágú, 64 kérdéses diagnosztikai szintfelmérőt, amely automatikusan feloldja a megfelelő kezdőegységet A1 és B2 között.</p></div></div>
           </details>
 
-          <details class="faq-tile" name="serbio-faq">
+          <details class="faq-item" name="serbio-faq">
             <summary>
               <span data-i18n="faq4Q">Valóban végigjátszható a tananyag fizetés nélkül?</span>
-              <span class="plus-icon" aria-hidden="true"></span>
+              <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-ans">
-              <div>
-                <p data-i18n="faq4A">
-                  Igen. Mind a 40 egység és az 1 140 lecke ingyenes, napi 5 AI chat-üzenettel és nulla hirdetéssel. A Serbio PRO csak a korlátlan AI beszélgetéshez mind a 10 helyszínen, a mélyreható AI elemzéshez, a végtelen szívhez és az exkluzív Branko kinézetekhez kell.
-                </p>
-              </div>
-            </div>
+            <div class="faq-ans"><div><p data-i18n="faq4A">Igen. Mind a 40 egység és az 1 140 lecke teljesen ingyenes, napi 5 AI chat-üzenettel és hirdetések nélkül. A Serbio PRO csak a korlátlan AI beszélgetéshez, az AI nyelvtani elemzéshez, a végtelen szívhez és az exkluzív Branko kinézetekhez kell.</p></div></div>
           </details>
 
-          <details class="faq-tile" name="serbio-faq">
+          <details class="faq-item" name="serbio-faq">
             <summary>
               <span data-i18n="faq5Q">Milyen telefonokra érhető el a Serbio?</span>
-              <span class="plus-icon" aria-hidden="true"></span>
+              <span class="faq-toggle" aria-hidden="true"></span>
             </summary>
-            <div class="faq-ans">
-              <div>
-                <p data-i18n="faq5A">
-                  Androidra közvetlenül a Google Play Áruházból tölthető le, és magyar, angol vagy orosz felülettel is használható.
-                </p>
-              </div>
-            </div>
+            <div class="faq-ans"><div><p data-i18n="faq5A">Androidra közvetlenül a Google Play Áruházból tölthető le, és magyar, angol vagy orosz felülettel is használható.</p></div></div>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- SECTION 6: INK-FILL MANIFESTO + CLOSING DOWNLOAD BAND -->
+    <!-- SECTION 6: CLEAN DOWNLOAD CLOSER ("THE OBJECT RETURNS") -->
     <section id="cta" class="cta-section">
-      <div class="wrap manifesto-wrap">
-        <p class="manifesto-text" data-fill data-i18n="manifestoText">
-          Negyven egység, kilencezer stúdióhang és tíz belgrádi helyszín a zsebedben, akkor is, ha éppen nincs térerő.
-        </p>
-      </div>
+      <div class="wrap cta-card" data-reveal>
+        <div class="cta-phones" data-ui>
+          <img src="assets/img/screens/quiz.webp" data-hu="assets/img/screens/quiz.webp" data-en="assets/img/screens/quiz.webp" data-ru="assets/img/screens/quiz-ru.webp" alt="Serbio kvíz képernyő" width="582" height="1258" loading="lazy" class="cta-phone-back localize-screen">
+          <img src="assets/img/screens/profile.webp" data-hu="assets/img/screens/profile.webp" data-en="assets/img/screens/profile.webp" data-ru="assets/img/screens/profile-ru.webp" alt="Serbio profil és Branko széria képernyő" width="582" height="1258" loading="lazy" class="cta-phone-front localize-screen">
+        </div>
 
-      <a
-        href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="cta-band"
-      >
-        <div class="wrap cta-band-inner">
-          <div class="cta-copy">
-            <h2 class="cta-heading" data-i18n="ctaHeading">KEZDD EL MA INGYEN</h2>
-            <span class="cta-mega" data-i18n="ctaMegaWord">LETÖLTÖM</span>
-          </div>
-          <img src="assets/img/branko_victory_medal.png" alt="Branko győzelmi éremmel" class="cta-branko" width="132" height="132" loading="lazy">
-          <div class="cta-launch">
-            <span class="cta-store" data-i18n="footerPlay">Google Play Áruház</span>
-            <svg class="cta-arrow" width="44" height="44" viewBox="0 0 48 48" fill="none" aria-hidden="true">
-              <path d="M12 36L36 12M36 12H16M36 12V32" stroke="currentColor" stroke-width="4" stroke-linecap="square"/>
-            </svg>
+        <div class="cta-body">
+          <img src="assets/img/branko_victory_medal.png" alt="Branko győzelmi éremmel" width="84" height="84" loading="lazy" class="cta-branko">
+          <h2 class="section-title" data-i18n="ctaHeading">Kezdj el ma szerbül beszélni</h2>
+          <p class="section-sub" data-i18n="ctaDesc">
+            Töltsd le ingyen a Google Play Áruházból: 40 egység, 9 000+ hang és 10 belgrádi AI helyszín vár, hirdetések nélkül.
+          </p>
+          <div class="cta-actions">
+            <a href="https://play.google.com/store/apps/details?id=com.meszkeee.serbio" target="_blank" rel="noopener noreferrer" class="btn btn-primary" data-i18n="ctaPrimary">Letöltés Google Play-en</a>
           </div>
         </div>
-      </a>
+      </div>
     </section>
   </main>
 
-  <!-- FOOTER -->
+  <!-- CALM FOOTER -->
   <footer class="site-footer">
-    <div class="wrap footer-top">
-      <div class="footer-left">
-        <img src="assets/img/branko_waving.png" alt="Branko integet" class="footer-branko" width="108" height="108" loading="lazy">
+    <div class="wrap footer-row">
+      <div class="footer-brand-wrap">
+        <img src="assets/img/branko_waving.png" alt="Branko integet" width="52" height="52" loading="lazy" class="footer-branko">
         <div>
-          <strong class="footer-brand" data-i18n="footerTag">Serbio mobilalkalmazás</strong>
-          <p class="footer-note" data-i18n="footerNote">Tanulj szerbül magabiztosan, reklámok nélkül.</p>
+          <strong data-i18n="footerTag">Serbio</strong>
+          <p data-i18n="footerNote">Offline szerb nyelvtanuló mobilapp</p>
         </div>
       </div>
 
@@ -740,8 +471,6 @@
       <span data-i18n="footerCopy">© 2026 Serbio. Minden jog fenntartva.</span>
       <span data-i18n="footerLangNote">Magyar · English · Русский</span>
     </div>
-
-    <div class="footer-monument" aria-hidden="true" id="footer-monument">SERBIO</div>
   </footer>
 
   <script src="app.js" defer></script>

@@ -1,53 +1,54 @@
+/* Serbio — Clean Interactive Showcase Engine (v2.0.2 verified data) */
 (() => {
   'use strict';
 
-  const PHRASE_AUDIO = [
-    'assets/audio/zdravo.mp3',
-    'assets/audio/tok_moze_jedna_kafa_sa_mlekom_molim_vas.mp3',
-    'assets/audio/tok_dobar_dan_moze_burek_sa_mesom.mp3',
-    'assets/audio/koliko_kosta.mp3',
-    'assets/audio/tok_beograd_je_glavni_grad_srbije.mp3',
-  ];
-  const QUIZ_OK_AUDIO = 'assets/audio/hvala_lepo.mp3';
-
   const I18N = {
     hu: {
-      metaTitle: 'Serbio: Tanulj szerbül offline',
-      metaDesc: '1 140 szerb lecke A1-től B2-ig, 1 289 szó, 9 000+ stúdióhang, 10 AI helyszín és azonnali latin-cirill váltó internet és reklámok nélkül.',
+      metaTitle: 'Serbio: Tanulj szerbül offline | 1 140 lecke, 9 000+ hang, 10 AI helyszín',
+      metaDesc: 'Tanulj szerbül offline reklámok nélkül: 40 egység A1-től B2-ig, 1 140 lecke, 1 289 szó, 9 000+ stúdióhang, Cirill Azbuka és Padeži trénerek, 10 belgrádi AI szerepjáték.',
       skipLink: 'Ugrás a tartalomhoz',
+      navScreens: 'Képernyők',
       navRegions: 'Régiók',
-      navFeatures: 'App',
       navVenues: 'Helyszínek',
       navPricing: 'Árak',
       navFaq: 'GYIK',
       navDownload: 'Letöltés',
-      heroTitle: ['BESZÉLJ', 'SZERBÜL'],
-      heroLead: '1 140 lecke A1-től B2-ig, 1 289 szótári szó, 9 000+ stúdióhang és 10 AI helyszín, internet és reklámok nélkül.',
+      heroTitle: ['Tanulj szerbül,', 'offline bárhol.'],
+      heroLead: 'Teljes A1–B2 offline tananyag: 40 egység, 1 140 lecke, 1 289 szó és 9 000+ anyanyelvi hang, cirill és latin írásmóddal, reklámok nélkül.',
       ctaPrimary: 'Letöltés Google Play-en',
-      heroSecondary: 'Nézd meg belülről',
+      heroAudioLat: 'Hangminta: „Zdravo!”',
+      heroAudioCyr: 'Звук: „Здраво!”',
       mUnits: 'egység',
-      mNodes: 'csomópont',
       mLessons: 'lecke',
       mWords: 'szó',
-      mVoices: 'hang',
-      studioTitle: 'Élő hangstúdió',
-      studioSub: 'Kattints és hallgasd meg Brankót',
-      p0Tr: 'Szia!',
-      p1Tr: 'Kaphatok egy tejeskávét, kérem?',
-      p2Tr: 'Jó napot, kérhetek egy húsos burekot?',
-      p3Tr: 'Mennyibe kerül?',
-      p4Tr: 'Belgrád Szerbia fővárosa.',
-      quizMiniPrompt: 'Mit jelent: „burek sa mesom”?',
-      quizChip1: 'Hideg víz',
-      quizChip2: 'Húsos burek',
-      quizChip3: 'Fekete kávé',
-      quizOk: 'Hvala lepo!',
-      quizNo: 'Próbáld újra!',
-      audioHint: 'Kattints bármelyik sorra a valódi Branko hanghoz.',
+      mVoices: 'stúdióhang',
+      screensHeading: 'Nézz bele az appba',
+      screensSub: 'Valódi alkalmazás-képernyők a belgrádi tanösvénytől a kiejtésgyakorlóig. Kattints bármelyik modulra.',
+      sc0Title: 'Kanyargós tanösvény',
+      sc0Desc: '40 egység, 260 csomópont, 80 Branko állomás és azonnali Cirill/Latin váltó.',
+      sc0Badge: '01 · Belgrád, Kalemegdan',
+      sc0Fact: 'Egyetlen koppintással válthatsz latin és cirill betűk között lecke közben is.',
+      sc1Title: 'Szókártyák és 9 000+ hang',
+      sc1Desc: '1 289 szó ragozva, 0.7× teknős lassítással és 1 288 élő példamondattal.',
+      sc1Badge: '02 · Teljes szótár és stúdióhang',
+      sc1Fact: 'Minden szó és mondat előre felvett anyanyelvi MP3-ként szól internet nélkül.',
+      sc2Title: 'Mondatépítő és 7 Padeži eset',
+      sc2Desc: 'Dinamikus kvízek, 56 célzott esetragozási feladat és 2 520 beszélt szó-súgó.',
+      sc2Badge: '03 · Életszerű kvíz és ragozás',
+      sc2Fact: 'Érinthető szó-súgók a mondatokban és azonnali offline nyelvtani magyarázat.',
+      sc3Title: 'Élő kiejtés és 30 Azbuka betű',
+      sc3Desc: 'Mikrofonos beszédgyakorlás valós időben, 5 modulos cirill ábécé gyorstrénerrel.',
+      sc3Badge: '04 · Interaktív beszéd és Azbuka',
+      sc3Fact: 'Hangos beszédfelismerés és 30 szerb cirill betű hamis barát tréninggel.',
+      sc4Title: 'Napi széria, trófeák és Branko',
+      sc4Desc: 'Heti és havi széria-naptár fagyasztással, 3 napi küldetés és 25 Branko kinézet.',
+      sc4Badge: '05 · Profil, barátok és ruhatár',
+      sc4Fact: 'Öltöztesd Brankót a 25 elérhető kinézetbe és mentsd a szériád fagyasztással.',
+      audioHint: 'Kattints bármelyik szerb kifejezésre.',
       audioPlaying: 'Lejátszás:',
-      audioBlocked: 'Koppints újra a hang elindításához.',
-      regionsHeading: 'NEGYVEN EGYSÉG SZERBIÁN ÁT',
-      regionsSub: 'Minden negyedik egység új szerb tájegységbe visz el Belgrádtól Niš erődjéig. Görgess végig rajtuk!',
+      audioBlocked: 'Kattints még egyszer a hang indításához.',
+      regionsHeading: 'Negyven egység Szerbián át',
+      regionsSub: 'Minden negyedik egység új szerbiai tájegységre visz Belgrádtól Niš erődjéig, cirill csillagképekkel kísérve.',
       r0Desc: 'Köszönések, kávézó, számok',
       r1Desc: 'Család, időpontok, étterem',
       r2Desc: 'Közlekedés, múlt idő (Perfekat)',
@@ -58,224 +59,232 @@
       r7Desc: 'Feltételes mód és igepárok',
       r8Desc: 'Viták, sajtóhírek, idiómák',
       r9Desc: 'Beszélt szleng és klitikum-szórend',
-      featuresHeading: 'VALÓDI BESZÉDRE',
-      pane0Tag: '100% repülőgép mód',
-      pane0Title: 'Zsebre vágott stúdió',
-      pane0Foot: 'Nincs szükség roamingra a határon: minden lecke, teszt és kiejtési fájl helyben fut.',
-      pane1Tag: '30 cirill betű · 5 modul',
-      pane1Title: 'Azbuka hamis barátok',
-      pane1Foot: 'Egyetlen érintéssel válthatsz latin és cirill írásmód között bármelyik leckében.',
-      pane2Tag: '7 eset · 56 gyakorlat',
-      pane2Title: 'Padeži és 1 289 szó',
-      pane2Foot: '1 289 szótári szó, 667 ragozott főnév, 1 288 példamondat és 2 520 beszélt szó-súgó.',
-      pane3Tag: '10 belgrádi AI helyszín · 25 Branko',
-      pane3Title: 'Élő párbeszédek',
-      pane3Foot: 'Gemini AI nyelvtani elemzés és 25 választható Branko póz a teljesítményeidért.',
-      ch0Title: 'Repülőgép üzemmód, nulla roaming',
-      ch0Desc: 'Mind az 1 140 lecke, az 1 289 szótári szó, az 1 288 példamondat és a 9 000+ MP3 hang a telefonodon fut, így offline és internet nélkül is tanulhatsz.',
-      ch1Title: 'Két egyenrangú írásmód és Azbuka',
-      ch1Desc: 'Tanulj latin betűkkel vagy cirillül: egy kattintással válthatsz, az 5 modulos Azbuka gyorstréner pedig a hamis barát betűkre is felkészít.',
-      ch2Title: 'A 7 szerb eset és élő szó-súgók',
-      ch2Desc: '56 célzott Padeži esetragozási gyakorlat, ragozott főnevek, 0.7× lassított hang és 2 520 beszélt nyelvi szó-súgó közvetlenül a mondatokban.',
-      ch3Title: '10 belgrádi AI helyszín és 64 kérdéses felmérő',
-      ch3Desc: 'Beszélgess pincérrel, pékkel, taxissal vagy gyógyszerésszel napi 5 ingyenes AI üzenettel, plusz offline döntési fával.',
-      venuesHeading: 'TÍZ BELGRÁDI HELYSZÍN',
-      venuesSub: 'Kattints bármelyik szerepjátékra a szerb nyitómondat és a küldetések megtekintéséhez.',
+      cap0Title: '100% repülőgép mód',
+      cap0Desc: 'Minden lecke, 1 288 példamondat és a 9 000+ MP3 hang fájlként a telefonodon fut, mobilnet nélkül.',
+      cap1Title: '30 Azbuka + Cirill ⇄ Latin',
+      cap1Desc: '5 modulos cirill gyorstréner hamis barát betűkkel, egy kattintásos írásmódváltással minden gyakorlatnál.',
+      cap2Title: '7 Padeži eset + szó-súgók',
+      cap2Desc: '56 célzott esetragozási feladat, 667 főnév ragozása és 2 520 beszélt nyelvi szó-súgó közvetlenül a mondatokban.',
+      cap3Title: '64 kérdéses szintfelmérő',
+      cap3Desc: '4 ágú diagnosztikai teszt kezdőtől B2-ig, plusz napi 5 ingyenes Gemini AI szerepjáték üzenet.',
+      venuesHeading: '10 belgrádi AI helyszín',
+      venuesSub: 'Gyakorolj pincérrel, pékkel, taxissal vagy gyógyszerésszel 3 küldetésen át Gemini AI-val és offline döntési fával.',
       v0Name: 'Skadarlija Kávézó',
-      v1Name: 'Dorćol Pékség (Pekara)',
+      v1Name: 'Dorćol Pékség',
       v2Name: 'Kalenić Piac',
-      v3Name: 'Hotel Moskva Recepció',
+      v3Name: 'Hotel Moskva',
       v4Name: 'Belgrádi Taxi',
       v5Name: 'Dorćol Gyógyszertár',
       v6Name: 'Skadarlija Étterem',
       v7Name: 'BAS Buszpályaudvar',
       v8Name: 'Knez Mihailova Butik',
       v9Name: 'Kalemegdan Turistainfó',
-      pricingHeading: 'INGYEN VÉGIGJÁTSZHATÓ',
-      pricingSub: 'Minden tananyag és hanganyag ingyenes, hirdetések nélkül. A PRO csak az extrákat nyitja.',
-      planFreeName: 'Ingyenes',
-      planFreePrice: '0 Ft',
-      planFreePeriod: 'örökre',
-      planFreeDesc: 'Teljes A1-B2 tananyag: mind a 40 egység, 1 140 lecke, 1 289 szó, 1 288 példamondat, 9 000+ offline hang, Azbuka és Padeži trénerek, napi 5 AI üzenet és nulla reklám.',
-      planFreeCta: 'Letöltés ingyen',
-      planProName: 'Serbio PRO',
-      planProPrice: '18 990 Ft',
-      planProPeriod: '/ év (~1 580 Ft/hó)',
-      planProDesc: '7 napos ingyenes próba: korlátlan Gemini AI szerepjáték mind a 10 belgrádi helyszínen, mélyreható AI nyelvtani elemzés, végtelen szív, mind a 25 Branko kinézet és arany PRO jelvény. Havi 3 190 Ft és örökös 31 990 Ft csomag is elérhető.',
-      planProCta: 'Indulás PRO-val',
-      faqTitle: 'GYAKORI KÉRDÉSEK',
+      pricingHeading: 'Ingyen végigjátszható',
+      pricingSub: 'Mind a 40 egység, 1 140 lecke és a 9 000+ hang ingyenes, nulla reklámmal. A PRO csak az extrákat nyitja.',
+      freeLabel: 'Ingyenes',
+      freePrice: '0 Ft',
+      freePeriod: 'örökre',
+      freeLi1: 'Mind a 40 egység (A1–B2), 260 csomópont és 1 140 lecke',
+      freeLi2: 'Teljes 1 289 szótári szó, 9 000+ hang és offline mód',
+      freeLi3: '30 betűs Azbuka és 7 esetű Padeži gyorstrénerek',
+      freeLi4: 'Napi 5 ingyenes Gemini AI szerepjáték üzenet + offline fa',
+      freeLi5: '14 Branko kinézet (8 ingyenes + 6 mérföldkő) és nulla reklám',
+      freeCta: 'Letöltés ingyen',
+      proLabel: 'Serbio PRO',
+      proPrice: '18 990 Ft',
+      proPeriod: '/ év (~1 580 Ft/hó · 7 nap ingyen)',
+      proLi1: 'Korlátlan Gemini AI szerepjáték mind a 10 belgrádi helyszínen',
+      proLi2: 'Részletes AI nyelvtani hibaelemzés lecke közben',
+      proLi3: 'Végtelen szív megszakítás nélküli gyakorláshoz',
+      proLi4: 'Mind a 25 Branko ruhatár kinézet (+11 PRO) és arany jelvény',
+      proLi5: 'Havi (3 190 Ft) vagy örökös (31 990 Ft) csomag is elérhető',
+      proCta: 'Indulás 7 nap ingyen',
+      faqHeading: 'Gyakori kérdések',
+      faqSub: 'Minden, amit az indulás előtt érdemes tudni a Serbióról.',
       faq1Q: 'Tényleg működik internet és mobilnet nélkül?',
-      faq1A: 'Igen. Mind az 1 140 lecke, az 1 289 szótári szó, az 1 288 példamondat, a 9 000+ előre felvett szerb MP3 hang, az Azbuka és Padeži trénerek, valamint a szabályalapú nyelvtani magyarázatok is a készülékeden futnak repülőgép üzemmódban.',
+      faq1A: 'Igen. Mind az 1 140 lecke, az 1 289 szótári szó, az 1 288 példamondat, a 9 000+ előre felvett szerb MP3 hang, az Azbuka és Padeži trénerek, valamint a szabályalapú nyelvtani magyarázatok is helyben, repülőgép üzemmódban futnak.',
       faq2Q: 'Meg kell tanulnom a cirill betűket az induláshoz?',
-      faq2A: 'Nem kötelező, mert az alkalmazásban bármikor egyetlen koppintással válthatsz latin és cirill írásmód között. Ha viszont meg szeretnéd tanulni, az 5 modulos Azbuka gyorstréner pár nap alatt magabiztossá tesz.',
+      faq2A: 'Nem kötelező. A felső sávban egyetlen koppintással válthatsz latin és cirill írásmód között bármikor, amikor pedig kedved van hozzá, az 5 modulos Azbuka gyorstréner megtanítja mind a 30 betűt.',
       faq3Q: 'Mi van, ha már tudok egy kicsit szerbül?',
-      faq3A: 'A 64 kérdéses, 4 ágú diagnosztikai szintfelmérő teszttel pontosan felmérjük a tudásodat A1-től B2-ig, és rögtön a neked megfelelő egységnél kapcsolódhatsz be.',
+      faq3A: 'Indításkor elvégezheted a 4 ágú, 64 kérdéses diagnosztikai szintfelmérőt, amely automatikusan feloldja a megfelelő kezdőegységet A1 és B2 között.',
       faq4Q: 'Valóban végigjátszható a tananyag fizetés nélkül?',
-      faq4A: 'Igen. Mind a 40 egység és az 1 140 lecke ingyenes, napi 5 AI chat-üzenettel és nulla hirdetéssel. A Serbio PRO csak a korlátlan AI beszélgetéshez mind a 10 helyszínen, a mélyreható AI elemzéshez, a végtelen szívhez és az exkluzív Branko kinézetekhez kell.',
+      faq4A: 'Igen. Mind a 40 egység és az 1 140 lecke teljesen ingyenes, napi 5 AI chat-üzenettel és hirdetések nélkül. A Serbio PRO csak a korlátlan AI beszélgetéshez, az AI nyelvtani elemzéshez, a végtelen szívhez és az exkluzív Branko kinézetekhez kell.',
       faq5Q: 'Milyen telefonokra érhető el a Serbio?',
       faq5A: 'Androidra közvetlenül a Google Play Áruházból tölthető le, és magyar, angol vagy orosz felülettel is használható.',
-      manifestoText: 'Negyven egység, kilencezer stúdióhang és tíz belgrádi helyszín a zsebedben, akkor is, ha éppen nincs térerő.',
-      ctaHeading: 'KEZDD EL MA INGYEN',
-      ctaMegaWord: 'LETÖLTÖM',
-      footerTag: 'Serbio mobilalkalmazás',
-      footerNote: 'Tanulj szerbül magabiztosan, reklámok nélkül.',
+      ctaHeading: 'Kezdj el ma szerbül beszélni',
+      ctaDesc: 'Töltsd le ingyen a Google Play Áruházból: 40 egység, 9 000+ hang és 10 belgrádi AI helyszín vár, hirdetések nélkül.',
+      footerTag: 'Serbio',
+      footerNote: 'Offline szerb nyelvtanuló mobilapp',
       footerPlay: 'Google Play Áruház',
       footerPrivacy: 'Adatvédelmi Tájékoztató',
       footerTerms: 'Felhasználási Feltételek',
       footerCopy: '© 2026 Serbio. Minden jog fenntartva.',
-      footerLangNote: 'Magyar · English · Русский',
+      footerLangNote: 'Magyar · English · Русский'
     },
     en: {
-      metaTitle: 'Serbio: Learn Serbian Offline',
-      metaDesc: '1,140 Serbian lessons from A1 to B2, 1,289 words, 9,000+ studio voices, 10 AI venues, and instant Latin-Cyrillic switching with zero ads.',
+      metaTitle: 'Serbio: Learn Serbian Offline | 1,140 Lessons, 9,000+ Voices, 10 AI Venues',
+      metaDesc: 'Learn Serbian completely offline with zero ads: 40 A1–B2 units, 1,140 lessons, 1,289 words, 9,000+ native MP3s, Azbuka & Padeži trainers, and 10 Belgrade AI scenarios.',
       skipLink: 'Skip to content',
+      navScreens: 'Screenshots',
       navRegions: 'Regions',
-      navFeatures: 'App',
       navVenues: 'Venues',
       navPricing: 'Pricing',
       navFaq: 'FAQ',
       navDownload: 'Download',
-      heroTitle: ['SPEAK', 'SERBIAN'],
-      heroLead: '1,140 lessons from A1 to B2, 1,289 lexicon words, 9,000+ studio voices, and 10 AI venues offline with zero ads.',
-      ctaPrimary: 'Get it on Google Play',
-      heroSecondary: 'Look inside',
+      heroTitle: ['Learn Serbian,', 'even offline.'],
+      heroLead: 'Full A1–B2 offline course: 40 units, 1,140 lessons, 1,289 words, and 9,000+ native recordings, Cyrillic and Latin side by side, zero ads.',
+      ctaPrimary: 'Download on Google Play',
+      heroAudioLat: 'Sample: „Zdravo!”',
+      heroAudioCyr: 'Audio: „Здраво!”',
       mUnits: 'units',
-      mNodes: 'nodes',
       mLessons: 'lessons',
       mWords: 'words',
       mVoices: 'voices',
-      studioTitle: 'Live Audio Studio',
-      studioSub: 'Tap any line to hear Branko speak',
-      p0Tr: 'Hello!',
-      p1Tr: 'Can I have a coffee with milk, please?',
-      p2Tr: 'Good day, may I have a meat burek?',
-      p3Tr: 'How much does it cost?',
-      p4Tr: 'Belgrade is the capital of Serbia.',
-      quizMiniPrompt: 'Meaning of “burek sa mesom”?',
-      quizChip1: 'Cold water',
-      quizChip2: 'Meat burek',
-      quizChip3: 'Black coffee',
-      quizOk: 'Hvala lepo!',
-      quizNo: 'Try again!',
-      audioHint: 'Click any phrase to hear Branko speak.',
+      screensHeading: 'Look inside the app',
+      screensSub: 'Real Serbio screens from the Kalemegdan learning path to live speaking practice. Tap any module.',
+      sc0Title: 'Winding Learning Path',
+      sc0Desc: '40 units, 260 nodes, 80 Branko stations, and instant Cyrillic/Latin switching.',
+      sc0Badge: '01 · Belgrade, Kalemegdan',
+      sc0Fact: 'Switch between Latin and Cyrillic anytime right from the top bar.',
+      sc1Title: 'Word Cards & 9,000+ Voices',
+      sc1Desc: '1,289 declined words, 0.7× slow playback, and 1,288 real Serbian sentences.',
+      sc1Badge: '02 · Lexicon & Studio Audio',
+      sc1Fact: 'Every word and sentence plays offline from locally bundled MP3 audio.',
+      sc2Title: 'Sentence Quizzes & 7 Padeži',
+      sc2Desc: 'Dynamic exercises, 56 targeted case drills, and 2,520 in-sentence word hints.',
+      sc2Badge: '03 · Context Quizzes & Cases',
+      sc2Fact: 'Tap any word inside an exercise for instant spoken hints and offline grammar help.',
+      sc3Title: 'Live Speaking & 30 Azbuka',
+      sc3Desc: 'Speech recognition feedback paired with the 5-module Cyrillic alphabet trainer.',
+      sc3Badge: '04 · Speaking & False Friends',
+      sc3Fact: 'Master Cyrillic false friends like P, C, B, H and practice real pronunciation.',
+      sc4Title: 'Streaks, Quests & Branko',
+      sc4Desc: 'Monthly streak calendar with freezes, 3 daily quests, and 25 Branko outfits.',
+      sc4Badge: '05 · Profile & Wardrobe',
+      sc4Fact: 'Collect milestone Branko looks for trophies and sync streaks with friends.',
+      audioHint: 'Tap any Serbian phrase to listen.',
       audioPlaying: 'Playing:',
-      audioBlocked: 'Tap again to start playback.',
-      regionsHeading: 'FORTY UNITS ACROSS SERBIA',
-      regionsSub: 'Every four units introduce a new Serbian region from Belgrade to Niš Fortress. Scroll sideways through all ten.',
-      r0Desc: 'Greetings, café orders, numbers',
+      audioBlocked: 'Tap once more to start playback.',
+      regionsHeading: 'Forty units across Serbia',
+      regionsSub: 'Every four units take you to a new landscape from Belgrade to Niš Fortress with floating Cyrillic stars.',
+      r0Desc: 'Greetings, coffee, numbers',
       r1Desc: 'Family, telling time, dining',
       r2Desc: 'Transit, past tense (Perfekat)',
-      r3Desc: 'Market prices, adjectives',
+      r3Desc: 'Markets, prices, adjectives',
       r4Desc: 'Travel, stays, future tense',
-      r5Desc: 'Opinions, health, storytelling',
+      r5Desc: 'Opinions, health, stories',
       r6Desc: 'Work, errands, all 7 cases',
-      r7Desc: 'Conditionals & verb aspects',
-      r8Desc: 'Debates, news, idioms',
-      r9Desc: 'Spoken slang & clitic order',
-      featuresHeading: 'BUILT TO SPEAK',
-      pane0Tag: '100% airplane mode',
-      pane0Title: 'Pocket audio studio',
-      pane0Foot: 'Zero border roaming required: every lesson, quiz, and audio file runs locally.',
-      pane1Tag: '30 Cyrillic letters · 5 modules',
-      pane1Title: 'Azbuka false friends',
-      pane1Foot: 'Flip between Latin and Cyrillic with a single tap inside any exercise.',
-      pane2Tag: '7 cases · 56 drills',
-      pane2Title: 'Padeži & 1,289 words',
-      pane2Foot: '1,289 dictionary entries, 667 inflected nouns, 1,288 sentences, and 2,520 word hints.',
-      pane3Tag: '10 Belgrade AI venues · 25 Branko',
-      pane3Title: 'Live conversations',
-      pane3Foot: 'Gemini AI grammar breakdowns plus 25 selectable Branko outfits earned by milestones.',
-      ch0Title: 'Airplane mode, zero roaming',
-      ch0Desc: 'All 1,140 lessons, 1,289 dictionary entries, 1,288 example sentences, and 9,000+ MP3 voices run on your device completely offline.',
-      ch1Title: 'Two equal scripts & Azbuka',
-      ch1Desc: 'Read Latin or Cyrillic side by side with one tap, and master look-alike false friends in the 5-module Azbuka trainer.',
-      ch2Title: 'All 7 Serbian cases & live word hints',
-      ch2Desc: '56 targeted Padeži drills, inflected nouns, 0.7× slow playback, and 2,520 spoken word hints inside exercises.',
-      ch3Title: '10 Belgrade AI venues & 64-question test',
-      ch3Desc: 'Practice with a waiter, baker, taxi driver, or pharmacist with 5 daily AI messages and offline decision trees.',
-      venuesHeading: 'TEN BELGRADE VENUES',
-      venuesSub: 'Select any roleplay venue to inspect its Serbian opening line and tasks.',
+      r7Desc: 'Conditionals and verb pairs',
+      r8Desc: 'Debates, news, local idioms',
+      r9Desc: 'Everyday slang and clitics',
+      cap0Title: '100% airplane mode',
+      cap0Desc: 'Every lesson, 1,288 example sentences, and all 9,000+ MP3 voices run locally with zero roaming.',
+      cap1Title: '30 Azbuka + Cyrillic ⇄ Latin',
+      cap1Desc: '5-module Cyrillic trainer with false-friend drills and one-tap script toggling across every task.',
+      cap2Title: '7 Padeži cases + word hints',
+      cap2Desc: '56 case-declension drills, 667 declined nouns, and 2,520 in-sentence spoken word hints.',
+      cap3Title: '64-question placement test',
+      cap3Desc: '4-branch CEFR diagnostic test from beginner to B2, plus 5 free Gemini AI roleplay messages daily.',
+      venuesHeading: '10 Belgrade AI scenarios',
+      venuesSub: 'Chat with a waiter, baker, taxi driver, or pharmacist through 3 real-world missions, with offline tree fallback.',
       v0Name: 'Skadarlija Café',
-      v1Name: 'Dorćol Bakery (Pekara)',
+      v1Name: 'Dorćol Bakery',
       v2Name: 'Kalenić Market',
-      v3Name: 'Hotel Moskva Reception',
+      v3Name: 'Hotel Moskva',
       v4Name: 'Belgrade Taxi',
       v5Name: 'Dorćol Pharmacy',
       v6Name: 'Skadarlija Restaurant',
       v7Name: 'BAS Bus Station',
       v8Name: 'Knez Mihailova Boutique',
-      v9Name: 'Kalemegdan Tourist Info',
-      pricingHeading: 'FREE TO FINISH',
-      pricingSub: 'Every lesson and voice clip is free with zero ads. PRO expands AI chat and extras.',
-      planFreeName: 'Free',
-      planFreePrice: '€0',
-      planFreePeriod: 'forever',
-      planFreeDesc: 'Complete A1-B2 curriculum: all 40 units, 1,140 lessons, 1,289 words, 1,288 sentences, 9,000+ offline voices, Azbuka & Padeži trainers, 5 AI messages/day, and zero ads.',
-      planFreeCta: 'Download free',
-      planProName: 'Serbio PRO',
-      planProPrice: '€47.99',
-      planProPeriod: '/ year (~€3.99/mo)',
-      planProDesc: '7-day free trial: unlimited Gemini AI roleplay across all 10 Belgrade venues, personalized AI grammar breakdowns, infinite hearts, all 25 Branko outfits, and golden PRO badge. Monthly (€7.99) and Lifetime (€79.99) also available.',
-      planProCta: 'Start with PRO',
-      faqTitle: 'COMMON QUESTIONS',
-      faq1Q: 'Does everything really work without internet?',
-      faq1A: 'Yes. All 1,140 lessons, 1,289 lexicon words, 1,288 sentences, 9,000+ Serbian MP3 clips, Azbuka & Padeži trainers, and rule-based grammar hints run locally in airplane mode.',
+      v9Name: 'Kalemegdan Info',
+      pricingHeading: 'Free from start to finish',
+      pricingSub: 'All 40 units, 1,140 lessons, and 9,000+ studio voices stay free with zero ads. PRO unlocks AI extras.',
+      freeLabel: 'Free',
+      freePrice: '€0',
+      freePeriod: 'forever',
+      freeLi1: 'All 40 units (A1–B2), 260 nodes, and 1,140 lessons',
+      freeLi2: 'Full 1,289-word dictionary, 9,000+ voices, and offline mode',
+      freeLi3: '30-letter Azbuka & 7-case Padeži rapid trainers',
+      freeLi4: '5 daily Gemini AI messages + full offline dialogue trees',
+      freeLi5: '14 Branko outfits (8 free + 6 milestone) and zero ads',
+      freeCta: 'Download Free',
+      proLabel: 'Serbio PRO',
+      proPrice: '€47.99',
+      proPeriod: '/ year (~€3.99/mo · 7 days free)',
+      proLi1: 'Unlimited Gemini AI roleplay across all 10 Belgrade venues',
+      proLi2: 'Deep AI grammar breakdown on exercise answers',
+      proLi3: 'Unlimited hearts for non-stop practice sessions',
+      proLi4: 'All 25 Branko outfits (+11 PRO) and gold profile badge',
+      proLi5: 'Monthly (€7.99) or Lifetime (€79.99) plans also available',
+      proCta: 'Start 7-day Free Trial',
+      faqHeading: 'Frequently asked questions',
+      faqSub: 'Everything worth knowing before downloading Serbio.',
+      faq1Q: 'Does Serbio really work without internet or mobile data?',
+      faq1A: 'Yes. All 1,140 lessons, 1,289 dictionary words, 1,288 sentences, 9,000+ Serbian studio MP3 clips, Azbuka & Padeži trainers, and rule-based grammar notes run completely offline.',
       faq2Q: 'Do I have to learn Cyrillic before starting?',
-      faq2A: 'No. You can flip between Latin and Cyrillic anytime with one tap. Whenever you are ready, our 5-module Azbuka trainer teaches all 30 letters quickly.',
-      faq3Q: 'What if I already know some Serbian?',
-      faq3A: 'Our 64-question, 4-branch diagnostic placement test measures your level across A1-B2 so you can skip ahead to the right unit immediately.',
-      faq4Q: 'Can I really finish the full course without paying?',
-      faq4A: 'Yes. All 40 units and 1,140 lessons are free with 5 AI chat messages per day and zero ads. Serbio PRO provides unlimited AI chat across all 10 venues, deep grammar breakdowns, infinite hearts, and extra Branko skins.',
-      faq5Q: 'Which phones support Serbio?',
-      faq5A: 'Available on Android via Google Play with English, Hungarian, and Russian interface languages.',
-      manifestoText: 'Forty units, nine thousand studio voices, and ten Belgrade venues in your pocket even with no signal.',
-      ctaHeading: 'START FREE TODAY',
-      ctaMegaWord: 'DOWNLOAD',
-      footerTag: 'Serbio Mobile App',
-      footerNote: 'Speak Serbian with confidence and zero ads.',
+      faq2A: 'No. Toggle Latin and Cyrillic at any time with one tap, and master the 30-letter Azbuka whenever you are ready.',
+      faq3Q: 'What if I already speak a little Serbian?',
+      faq3A: 'Take the 4-branch, 64-question placement test right after install to jump straight to your CEFR starting unit between A1 and B2.',
+      faq4Q: 'Can I complete the whole A1–B2 course without paying?',
+      faq4A: 'Yes. All 40 units and 1,140 lessons are free with 5 AI chat messages per day and zero ads. Serbio PRO only unlocks unlimited AI chat, deep grammar analysis, infinite hearts, and PRO outfits.',
+      faq5Q: 'Which phones run Serbio?',
+      faq5A: 'Available on Android via Google Play Store with English, Hungarian, and Russian app interfaces.',
+      ctaHeading: 'Start speaking Serbian today',
+      ctaDesc: 'Download free on Google Play: 40 units, 9,000+ voices, and 10 Belgrade AI scenarios waiting without ads.',
+      footerTag: 'Serbio',
+      footerNote: 'Offline Serbian language app',
       footerPlay: 'Google Play Store',
       footerPrivacy: 'Privacy Policy',
       footerTerms: 'Terms of Service',
       footerCopy: '© 2026 Serbio. All rights reserved.',
-      footerLangNote: 'Magyar · English · Русский',
+      footerLangNote: 'Magyar · English · Русский'
     },
     ru: {
-      metaTitle: 'Serbio: Учи сербский офлайн',
-      metaDesc: '1 140 уроков сербского от A1 до B2, 1 289 слов, 9 000+ студийных аудио, 10 ИИ-локаций и переключатель латиница-кириллица без рекламы.',
+      metaTitle: 'Serbio: Учи сербский офлайн | 1 140 уроков, 9 000+ аудио и 10 ИИ-сцен',
+      metaDesc: 'Учи сербский без сети и рекламы: 40 модулей A1–B2, 1 140 уроков, 1 289 слов, 9 000+ студийных MP3, тренажёры Азбуки и падежей Padeži, 10 ИИ-локаций Белграда.',
       skipLink: 'Перейти к содержанию',
+      navScreens: 'Экраны',
       navRegions: 'Регионы',
-      navFeatures: 'Обзор',
       navVenues: 'Локации',
       navPricing: 'Тарифы',
       navFaq: 'Вопросы',
       navDownload: 'Скачать',
-      heroTitle: ['ГОВОРИ', 'СЕРБСКИ'],
-      heroLead: '1 140 уроков от A1 до B2, 1 289 слов, 9 000+ студийных записей и 10 ИИ-локаций без рекламы и сети.',
+      heroTitle: ['Говори по-сербски,', 'даже без сети.'],
+      heroLead: 'Полный офлайн-курс A1–B2: 40 модулей, 1 140 уроков, 1 289 слов и 9 000+ студийных записей, кириллица и латиница наравне, без рекламы.',
       ctaPrimary: 'Скачать в Google Play',
-      heroSecondary: 'Что внутри',
+      heroAudioLat: 'Пример: „Zdravo!”',
+      heroAudioCyr: 'Аудио: „Здраво!”',
       mUnits: 'модулей',
-      mNodes: 'станций',
       mLessons: 'уроков',
       mWords: 'слов',
-      mVoices: 'аудио',
-      studioTitle: 'Живая аудиостудия',
-      studioSub: 'Нажми на строку, чтобы услышать Бранко',
-      p0Tr: 'Привет!',
-      p1Tr: 'Можно один кофе с молоком, пожалуйста?',
-      p2Tr: 'Добрый день, можно бурек с мясом?',
-      p3Tr: 'Сколько стоит?',
-      p4Tr: 'Белград — столица Сербии.',
-      quizMiniPrompt: 'Что значит «burek sa mesom»?',
-      quizChip1: 'Холодная вода',
-      quizChip2: 'Бурек с мясом',
-      quizChip3: 'Чёрный кофе',
-      quizOk: 'Hvala lepo!',
-      quizNo: 'Попробуй ещё!',
-      audioHint: 'Нажми на любую фразу для живой озвучки Бранко.',
+      mVoices: 'аудиозаписей',
+      screensHeading: 'Загляни внутрь приложения',
+      screensSub: 'Реальные экраны Serbio от тропы по Калемегдану до тренировки произношения. Нажми на любой раздел.',
+      sc0Title: 'Интерактивная карта уроков',
+      sc0Desc: '40 модулей, 260 станций, 80 точек Бранко и мгновенное переключение алфавитов.',
+      sc0Badge: '01 · Белград, Калемегдан',
+      sc0Fact: 'Переключайся между латиницей и кириллицей одним касанием прямо во время урока.',
+      sc1Title: 'Карточки слов и 9 000+ аудио',
+      sc1Desc: '1 289 слов со склонениями, замедлением 0.7× и 1 288 живыми примерами.',
+      sc1Badge: '02 · Словарь и студийная озвучка',
+      sc1Fact: 'Каждое слово и фраза звучат локально из встроенных MP3-файлов без роуминга.',
+      sc2Title: 'Конструктор фраз и 7 падежей',
+      sc2Desc: 'Динамические квизы, 56 заданий Padeži и 2 520 речевых подсказок внутри фраз.',
+      sc2Badge: '03 · Живые квизы и падежи',
+      sc2Fact: 'Нажми на любое слово в задании для мгновенной подсказки и разбора грамматики.',
+      sc3Title: 'Речь и 30 букв Азбуки',
+      sc3Desc: 'Распознавание речи в реальном времени и 5-модульный тренажёр кириллицы.',
+      sc3Badge: '04 · Произношение и Азбука',
+      sc3Fact: 'Разбери ложных друзей кириллицы (P, C, B, H) и отработай чистое сербское звучание.',
+      sc4Title: 'Ударный режим и Бранко',
+      sc4Desc: 'Календарь ударных серий с заморозками, 3 ежедневных задания и 25 образов Бранко.',
+      sc4Badge: '05 · Профиль и гардероб',
+      sc4Fact: 'Открывай награды, наряжай Бранко в 25 костюмов и соревнуйся с друзьями.',
+      audioHint: 'Нажми на любую сербскую фразу для прослушивания.',
       audioPlaying: 'Воспроизведение:',
       audioBlocked: 'Нажми ещё раз для запуска звука.',
-      regionsHeading: 'СОРОК МОДУЛЕЙ ПО СЕРБИИ',
-      regionsSub: 'Каждые четыре модуля открывают новый регион от Белграда до крепости Ниш. Прокрути вбок все десять.',
+      regionsHeading: 'Сорок модулей по Сербии',
+      regionsSub: 'Каждые четыре модуля открывают новый регион от Белграда до крепости Ниш со звёздной кириллицей.',
       r0Desc: 'Приветствия, кафе, числа',
       r1Desc: 'Семья, время, ресторан',
       r2Desc: 'Транспорт, прошедшее время',
@@ -283,131 +292,370 @@
       r4Desc: 'Поездки, жильё, будущее время',
       r5Desc: 'Мнение, здоровье, рассказы',
       r6Desc: 'Работа, дела, все 7 падежей',
-      r7Desc: 'Условное наклонение, виды глаголов',
+      r7Desc: 'Условное наклонение и виды глаголов',
       r8Desc: 'Дискуссии, новости, идиомы',
       r9Desc: 'Разговорный сленг и клитики',
-      featuresHeading: 'ЖИВАЯ РЕЧЬ',
-      pane0Tag: '100% авиарежим',
-      pane0Title: 'Студия в кармане',
-      pane0Foot: 'Роуминг не нужен: каждый урок, тест и аудиозапись работают локально.',
-      pane1Tag: '30 букв кириллицы · 5 модулей',
-      pane1Title: 'Ложные друзья азбуки',
-      pane1Foot: 'Переключайся между латиницей и кириллицей одним касанием в любом упражнении.',
-      pane2Tag: '7 падежей · 56 заданий',
-      pane2Title: 'Падежи и 1 289 слов',
-      pane2Foot: '1 289 слов, 667 существительных, 1 288 примеров и 2 520 речевых подсказок.',
-      pane3Tag: '10 ИИ-локаций Белграда · 25 образов',
-      pane3Title: 'Живые диалоги',
-      pane3Foot: 'Разбор ошибок от Gemini ИИ и 25 костюмов Бранко за достижения.',
-      ch0Title: 'Авиарежим и ноль роуминга',
-      ch0Desc: 'Все 1 140 уроков, словарь на 1 289 слов, 1 288 фраз и 9 000+ MP3-записей хранятся на телефоне и работают офлайн.',
-      ch1Title: 'Два равноправных алфавита и Азбука',
-      ch1Desc: 'Читай латиницей или кириллицей, переключаясь одним тапом, и тренируй все 30 букв в быстром тренажёре Азбуки.',
-      ch2Title: 'Все 7 падежей и подсказки в словах',
-      ch2Desc: '56 упражнений Padeži, склоняемые формы, замедление 0.7× и 2 520 подсказок прямо внутри предложений.',
-      ch3Title: '10 локаций Белграда и тест из 64 вопросов',
-      ch3Desc: 'Тренируйся с официантом, пекарем, таксистом или фармацевтом с 5 ИИ-сообщениями в день и офлайн-деревом.',
-      venuesHeading: 'ДЕСЯТЬ ЛОКАЦИЙ БЕЛГРАДА',
-      venuesSub: 'Нажми на любую сцену, чтобы увидеть сербскую фразу и задачи диалога.',
-      v0Name: 'Кафана Скадарлия',
+      cap0Title: '100% авиарежим',
+      cap0Desc: 'Все уроки, 1 288 примеров и 9 000+ MP3-записей хранятся на телефоне и работают без интернета.',
+      cap1Title: '30 букв + Кириллица ⇄ Латиница',
+      cap1Desc: '5-модульный тренажёр сербской Азбуки и мгновенная смена письменности в каждом задании.',
+      cap2Title: '7 падежей + 2 520 подсказок',
+      cap2Desc: '56 упражнений на падежи Padeži, 667 существительных со склонениями и живые подсказки.',
+      cap3Title: 'Входной тест из 64 вопросов',
+      cap3Desc: '4-ветвистая диагностика от A1 до B2 и по 5 бесплатных ИИ-сообщений каждый день.',
+      venuesHeading: '10 ИИ-локаций Белграда',
+      venuesSub: 'Тренируйся с официантом, пекарем, таксистом или фармацевтом через 3 миссии, с Gemini ИИ и офлайн-деревом.',
+      v0Name: 'Кафе Скадарлия',
       v1Name: 'Пекарня Дорчол',
       v2Name: 'Рынок Каленич',
       v3Name: 'Отель Москва',
-      v4Name: 'Белградское такси',
+      v4Name: 'Такси Белграда',
       v5Name: 'Аптека Дорчол',
       v6Name: 'Ресторан Скадарлия',
       v7Name: 'Автовокзал BAS',
-      v8Name: 'Бутик Кнез Михаилова',
+      v8Name: 'Бутик Кнез Михайлова',
       v9Name: 'Инфоцентр Калемегдан',
-      pricingHeading: 'ВСЁ ПРОХОДИТСЯ БЕСПЛАТНО',
-      pricingSub: 'Весь курс и озвучка бесплатны без рекламы. PRO расширяет ИИ-чаты и опции.',
-      planFreeName: 'Бесплатно',
-      planFreePrice: '€0',
-      planFreePeriod: 'навсегда',
-      planFreeDesc: 'Полный курс A1-B2: все 40 модулей, 1 140 уроков, 1 289 слов, 1 288 фраз, 9 000+ офлайн-аудио, тренажёры Азбуки и Падежей, 5 ИИ-сообщений в день и никакой рекламы.',
-      planFreeCta: 'Скачать бесплатно',
-      planProName: 'Serbio PRO',
-      planProPrice: '4 790 ₽',
-      planProPeriod: '/ год (~399 ₽/мес)',
-      planProDesc: '7 дней бесплатно: безлимитные ИИ-диалоги во всех 10 локациях Белграда, глубокий ИИ-разбор грамматики, бесконечные жизни, все 25 образов Бранко и золотой значок PRO. Доступны месяц (790 ₽) и навсегда (7 990 ₽).',
-      planProCta: 'Начать с PRO',
-      faqTitle: 'ЧАСТЫЕ ВОПРОСЫ',
-      faq1Q: 'Приложение правда работает без интернета?',
-      faq1A: 'Да. Все 1 140 уроков, словарь на 1 289 слов, 1 288 примеров, 9 000+ сербских MP3-записей, тренажёры Азбуки и Падежей и базовые правила грамматики работают в авиарежиме.',
-      faq2Q: 'Нужно ли знать кириллицу перед началом?',
-      faq2A: 'Не обязательно: в приложении можно в любой момент переключаться между латиницей и кириллицей одним касанием. А выучить все 30 букв поможет быстрый тренажёр из 5 модулей.',
-      faq3Q: 'Что делать, если я уже немного говорю по-сербски?',
-      faq3A: 'Диагностический тест из 64 вопросов в 4 ветках определит ваш уровень от A1 до B2 и сразу откроет нужный этап пути.',
-      faq4Q: 'Весь курс действительно можно пройти бесплатно?',
-      faq4A: 'Да. Все 40 модулей и 1 140 уроков бесплатны, с 5 ИИ-сообщениями в день и без рекламы. Serbio PRO нужен для безлимитного ИИ-чата во всех 10 локациях, разбора ошибок, бесконечных жизней и скинов Бранко.',
-      faq5Q: 'На каких телефонах работает Serbio?',
-      faq5A: 'Приложение доступно для Android в Google Play и поддерживает русский, английский и венгерский языки интерфейса.',
-      manifestoText: 'Сорок модулей, девять тысяч студийных записей и десять локаций Белграда в кармане даже без сети.',
-      ctaHeading: 'НАЧНИ БЕСПЛАТНО СЕГОДНЯ',
-      ctaMegaWord: 'СКАЧАТЬ',
-      footerTag: 'Приложение Serbio',
-      footerNote: 'Говори по-сербски уверенно и без рекламы.',
-      footerPlay: 'Google Play Маркет',
+      pricingHeading: 'Весь курс бесплатен',
+      pricingSub: 'Все 40 модулей, 1 140 уроков и 9 000+ студийных записей открыты бесплатно и без рекламы.',
+      freeLabel: 'Бесплатно',
+      freePrice: '0 ₽',
+      freePeriod: 'навсегда',
+      freeLi1: 'Все 40 модулей (A1–B2), 260 станций и 1 140 уроков',
+      freeLi2: 'Полный словарь (1 289 слов), 9 000+ аудио и офлайн',
+      freeLi3: 'Тренажёры Азбуки (30 букв) и Padeži (7 падежей)',
+      freeLi4: '5 бесплатных ИИ-сообщений в день + офлайн-сценарии',
+      freeLi5: '14 образов Бранко (8 базовых + 6 за трофеи) без рекламы',
+      freeCta: 'Скачать бесплатно',
+      proLabel: 'Serbio PRO',
+      proPrice: '4 790 ₽',
+      proPeriod: '/ год (~399 ₽/мес · 7 дней бесплатно)',
+      proLi1: 'Безлимитный Gemini ИИ во всех 10 локациях Белграда',
+      proLi2: 'Подробный ИИ-разбор ошибок грамматики в уроках',
+      proLi3: 'Бесконечные сердца для занятий без пауз',
+      proLi4: 'Все 25 образов Бранко (+11 PRO) и золотой значок',
+      proLi5: 'Также доступны месяц (790 ₽) и навсегда (7 990 ₽)',
+      proCta: 'Начать 7 дней бесплатно',
+      faqHeading: 'Частые вопросы',
+      faqSub: 'Главное, что стоит знать перед установкой Serbio.',
+      faq1Q: 'Приложение правда работает без мобильного интернета?',
+      faq1A: 'Да. Все 1 140 уроков, словарь, 1 288 предложений, 9 000+ MP3-записей и тренажёры Азбуки и Padeži запускаются полностью локально в авиарежиме.',
+      faq2Q: 'Нужно ли учить кириллицу до начала занятий?',
+      faq2A: 'Нет. В любой момент можно переключиться между латиницей и кириллицей одним тапом, а тренажёр Азбуки научит всем 30 буквам.',
+      faq3Q: 'А если я уже немного знаю сербский?',
+      faq3A: 'Пройди 4-ветвистый тест из 64 вопросов: приложение сразу откроет твой точный уровень от A1 до B2.',
+      faq4Q: 'Можно ли пройти весь курс без подписки?',
+      faq4A: 'Да, все 40 модулей A1–B2, аудиозаписи и ежедневные 5 ИИ-сообщений полностью бесплатны. PRO открывает только безлимитный ИИ, бесконечные сердца и PRO-образы.',
+      faq5Q: 'На каких устройствах работает Serbio?',
+      faq5A: 'Доступно для Android в Google Play на русском, венгерском и английском языках.',
+      ctaHeading: 'Заговори по-сербски уже сегодня',
+      ctaDesc: 'Скачай бесплатно в Google Play: 40 модулей, 9 000+ аудио и 10 локаций Белграда без рекламы.',
+      footerTag: 'Serbio',
+      footerNote: 'Офлайн-приложение для сербского языка',
+      footerPlay: 'Google Play',
       footerPrivacy: 'Политика конфиденциальности',
       footerTerms: 'Условия использования',
       footerCopy: '© 2026 Serbio. Все права защищены.',
-      footerLangNote: 'Magyar · English · Русский',
-    },
+      footerLangNote: 'Magyar · English · Русский'
+    }
   };
+
+  const SCREENS = [
+    {
+      disc: 'disc-blue',
+      src: 'assets/img/screens/path.webp',
+      ruSrc: 'assets/img/screens/path-ru.webp',
+      badgeKey: 'sc0Badge',
+      factKey: 'sc0Fact'
+    },
+    {
+      disc: 'disc-sky',
+      src: 'assets/img/screens/word.webp',
+      ruSrc: 'assets/img/screens/word-ru.webp',
+      badgeKey: 'sc1Badge',
+      factKey: 'sc1Fact'
+    },
+    {
+      disc: 'disc-teal',
+      src: 'assets/img/screens/quiz.webp',
+      ruSrc: 'assets/img/screens/quiz-ru.webp',
+      badgeKey: 'sc2Badge',
+      factKey: 'sc2Fact'
+    },
+    {
+      disc: 'disc-amber',
+      src: 'assets/img/screens/speaking.webp',
+      ruSrc: 'assets/img/screens/speaking-ru.webp',
+      badgeKey: 'sc3Badge',
+      factKey: 'sc3Fact'
+    },
+    {
+      disc: 'disc-slate',
+      src: 'assets/img/screens/profile.webp',
+      ruSrc: 'assets/img/screens/profile-ru.webp',
+      badgeKey: 'sc4Badge',
+      factKey: 'sc4Fact'
+    }
+  ];
+
+  const VENUES = [
+    {
+      nameKey: 'v0Name', meta: 'Marko · A1',
+      npcLat: 'Dobar dan! Izvolite, šta želite da popijete?',
+      npcCyr: 'Добар дан! Изволите, шта желите да попијете?',
+      userLat: 'Molim vas jednu kafu sa mlekom i kiselu vodu!',
+      userCyr: 'Молим вас једну кафу са млеком и киселу воду!',
+      missions: {
+        hu: ['Tejeskávé rendelése', 'Ásványvíz kérése', 'Számla kérése'],
+        en: ['Order coffee with milk', 'Ask for sparkling water', 'Request the bill'],
+        ru: ['Заказать кофе с молоком', 'Попросить минералку', 'Попросить счёт']
+      }
+    },
+    {
+      nameKey: 'v1Name', meta: 'Vesna · A1',
+      npcLat: 'Dobro jutro! Šta ćemo danas iz rerne?',
+      npcCyr: 'Добро јутро! Шта ћемо данас из рерне?',
+      userLat: 'Jedan topao burek sa mesom i jogurt, molim.',
+      userCyr: 'Један топао бурек са месом и јогурт, молим.',
+      missions: {
+        hu: ['Húsos burek rendelése', 'Ivójoghurt választása', 'Készpénzes fizetés'],
+        en: ['Order meat burek', 'Pick drinking yogurt', 'Pay at the counter'],
+        ru: ['Заказать бурек с мясом', 'Выбрать йогурт', 'Оплатить заказ']
+      }
+    },
+    {
+      nameKey: 'v2Name', meta: 'Dragan · A2',
+      npcLat: 'Izvolite komšija, sveže jagode i sir sa sela!',
+      npcCyr: 'Изволите комшија, свеже јагоде и сир са села!',
+      userLat: 'Koliko košta kilo paradajza? Dajte mi pola kila.',
+      userCyr: 'Колико кошта кило парадајза? Дајте ми пола кила.',
+      missions: {
+        hu: ['Kilós ár kérdezése', 'Súly kérése (pola kila)', 'Alkudozás piacon'],
+        en: ['Ask price per kilo', 'Order by weight', 'Friendly market haggle'],
+        ru: ['Узнать цену за кило', 'Взять полкило', 'Поторговаться на рынке']
+      }
+    },
+    {
+      nameKey: 'v3Name', meta: 'Stefan · A2',
+      npcLat: 'Dobro došli u Hotel Moskva! Imate li rezervaciju?',
+      npcCyr: 'Добро дошли у Хотел Москва! Имате ли резервацију?',
+      userLat: 'Da, rezervisao sam sobu za tri noći.',
+      userCyr: 'Да, резервисао сам собу за три ноћи.',
+      missions: {
+        hu: ['Szobafoglalás egyeztetés', 'Wi-Fi és reggeli kérdés', 'Késői kijelentkezés'],
+        en: ['Confirm hotel booking', 'Ask Wi-Fi & breakfast', 'Request late checkout'],
+        ru: ['Подтвердить бронь', 'Спросить о Wi-Fi и завтраке', 'Поздний выезд']
+      }
+    },
+    {
+      nameKey: 'v4Name', meta: 'Nemanja · A1',
+      npcLat: 'Gde idemo danas? Do Kalemegdana ili Slavije?',
+      npcCyr: 'Где идемо данас? До Калемегдана или Славије?',
+      userLat: 'Do Kalemegdana, molim vas. Koliko traje vožnja?',
+      userCyr: 'До Калемегдана, молим вас. Колико траје вожња?',
+      missions: {
+        hu: ['Cím megadása', 'Menetidő és tarifa', 'Kártyás fizetés kérdése'],
+        en: ['Give destination', 'Ask duration & fare', 'Check card payment'],
+        ru: ['Назвать адрес', 'Время и цена поездки', 'Оплата картой']
+      }
+    },
+    {
+      nameKey: 'v5Name', meta: 'Jelena · A1',
+      npcLat: 'Dobar dan, kako mogu da vam pomognem?',
+      npcCyr: 'Добар дан, како могу да вам помогнем?',
+      userLat: 'Boli me glava, treba mi nešto za bolove.',
+      userCyr: 'Боли ме глава, треба ми нешто за болове.',
+      missions: {
+        hu: ['Fejfájás jelzése', 'Adagolás kérdezése', 'Allergia egyeztetés'],
+        en: ['Describe headache', 'Ask dosage advice', 'Mention allergies'],
+        ru: ['Описать симптомы', 'Уточнить дозировку', 'Сказать об аллергии']
+      }
+    },
+    {
+      nameKey: 'v6Name', meta: 'Goran · A2',
+      npcLat: 'Dobro veče! Sto za dvoje pored muzike?',
+      npcCyr: 'Добро вече! Сто за двоје поред музике?',
+      userLat: 'Da, hvala! Šta preporučujete za večeru?',
+      userCyr: 'Да, хвала! Шта препоручујете за вечеру?',
+      missions: {
+        hu: ['Asztalfoglalás', 'Séfajánlat kérése', 'Allergén egyeztetés'],
+        en: ['Book a table for two', 'Ask house specialty', 'Check ingredients'],
+        ru: ['Занять столик на двоих', 'Рекомендация шефа', 'Проверить состав']
+      }
+    },
+    {
+      nameKey: 'v7Name', meta: 'Milica · A1',
+      npcLat: 'Koji grad vam treba i u koliko sati?',
+      npcCyr: 'Који град вам треба и у koliko сати?',
+      userLat: 'Jednu povratnu kartu za Novi Sad, kada kreće?',
+      userCyr: 'Једну повратну карту за Нови Сад, када креће?',
+      missions: {
+        hu: ['Menetjegy Újvidékre', 'Peron szám kérdezése', 'Indulási idő'],
+        en: ['Buy Novi Sad ticket', 'Ask platform number', 'Check departure time'],
+        ru: ['Билет до Нови-Сада', 'Узнать платформу', 'Время отправления']
+      }
+    },
+    {
+      nameKey: 'v8Name', meta: 'Ana · A2',
+      npcLat: 'Izvolite, tražite li određenu veličinu ili boju?',
+      npcCyr: 'Изволите, тражите ли одређену величину или боју?',
+      userLat: 'Mogu li da probam ovu jaknu u plavoj boji?',
+      userCyr: 'Могу ли да пробам ову јакну у плавој боји?',
+      missions: {
+        hu: ['Méret és szín kérése', 'Próbafülke használata', 'Fizetés és csere'],
+        en: ['Ask size and color', 'Try it on', 'Exchange / payment'],
+        ru: ['Выбрать размер и цвет', 'Попросить примерить', 'Оплата и возврат']
+      }
+    },
+    {
+      nameKey: 'v9Name', meta: 'Luka · A1',
+      npcLat: 'Zdravo! Koje znamenitosti želite da vidite?',
+      npcCyr: 'Здраво! Које знаменитости желите да видите?',
+      userLat: 'Kako da stignem do Hrama Svetog Save odavde?',
+      userCyr: 'Како да стигнем до Храма Светог Саве одавде?',
+      missions: {
+        hu: ['Útvonal kérdezése', 'Nyitvatartás', 'Helyi tipp kérése'],
+        en: ['Ask directions', 'Check opening hours', 'Get local tip'],
+        ru: ['Спросить дорогу', 'Часы работы', 'Совет от местного']
+      }
+    }
+  ];
 
   let lang = 'hu';
   let scriptMode = 'lat';
   let playbackRate = 1.0;
+  let activeScreenIdx = 0;
+  let activeVenueIdx = 0;
+  let reelIndex = 0;
   let activeAudio = null;
-  let activePhraseIdx = 0;
 
-  function setStatus(text) {
+  const badgeText = () => ({ hu: 'küldetés', en: 'missions', ru: 'миссии' }[lang] || 'küldetés');
+
+  function setStatus(msg) {
     const el = document.getElementById('audio-status');
-    if (el) el.textContent = text;
+    if (el) el.textContent = msg;
   }
 
-  function playClip(src, btnRow) {
+  function playSample(src, labelEl, btnEl) {
     if (activeAudio) {
       activeAudio.pause();
       activeAudio.currentTime = 0;
     }
-    document.querySelectorAll('.phrase-row').forEach((r) => r.classList.remove('is-audio-active'));
+    document.querySelectorAll('.track-pill.is-playing, .audio-hero-btn.is-playing').forEach((n) => n.classList.remove('is-playing'));
 
     const audio = new Audio(src);
     audio.playbackRate = playbackRate;
     activeAudio = audio;
-    if (btnRow) btnRow.classList.add('is-audio-active');
+    if (btnEl) btnEl.classList.add('is-playing');
+    const txt = labelEl ? labelEl.textContent : 'Zdravo!';
+    setStatus(`${I18N[lang].audioPlaying} „${txt}” (${playbackRate === 0.7 ? '0.7×' : '1.0×'})`);
 
     audio.addEventListener('ended', () => {
-      if (btnRow) btnRow.classList.remove('is-audio-active');
+      if (btnEl) btnEl.classList.remove('is-playing');
     });
 
     const p = audio.play();
     if (p && typeof p.catch === 'function') {
       p.catch(() => {
-        if (btnRow) btnRow.classList.remove('is-audio-active');
+        if (btnEl) btnEl.classList.remove('is-playing');
         setStatus(I18N[lang].audioBlocked);
       });
     }
+  }
+
+  function renderScreen(idx, animate) {
+    activeScreenIdx = idx;
+    const item = SCREENS[idx];
+    if (!item) return;
+
+    document.querySelectorAll('.screen-tab').forEach((tab, i) => {
+      const on = i === idx;
+      tab.classList.toggle('is-active', on);
+      tab.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+    document.querySelectorAll('.thumb-btn').forEach((btn, i) => {
+      btn.classList.toggle('is-active', i === idx);
+    });
+
+    const disc = document.getElementById('screen-disc');
+    if (disc) {
+      disc.className = `screen-disc ${item.disc}`;
+    }
+
+    const img = document.getElementById('active-screen-img');
+    if (img) {
+      const nextSrc = lang === 'ru' ? item.ruSrc : item.src;
+      if (animate) {
+        img.classList.remove('is-swapping');
+        void img.offsetWidth;
+        img.classList.add('is-swapping');
+      }
+      img.src = nextSrc;
+    }
+
+    const badge = document.getElementById('active-screen-badge');
+    const fact = document.getElementById('active-screen-fact');
+    const dict = I18N[lang];
+    if (badge) badge.textContent = dict[item.badgeKey];
+    if (fact) fact.textContent = dict[item.factKey];
+  }
+
+  function renderVenue(idx) {
+    activeVenueIdx = idx;
+    const v = VENUES[idx];
+    if (!v) return;
+    const dict = I18N[lang];
+
+    document.querySelectorAll('.venue-chip').forEach((chip, i) => {
+      const on = i === idx;
+      chip.classList.toggle('is-open', on);
+      chip.setAttribute('aria-selected', on ? 'true' : 'false');
+    });
+
+    const titleEl = document.getElementById('vp-title');
+    const badgeEl = document.getElementById('vp-badge');
+    const npcEl = document.getElementById('vp-npc');
+    const userEl = document.getElementById('vp-user');
+    const m1 = document.getElementById('vp-m1');
+    const m2 = document.getElementById('vp-m2');
+    const m3 = document.getElementById('vp-m3');
+
+    const levelOnly = v.meta.split('·').pop().trim();
+    if (titleEl) titleEl.textContent = `${dict[v.nameKey]} · ${v.meta.split('·')[0].trim()}`;
+    if (badgeEl) badgeEl.textContent = `${levelOnly} · 3 ${badgeText()}`;
+    if (npcEl) {
+      npcEl.textContent = scriptMode === 'cyr' ? v.npcCyr : v.npcLat;
+      npcEl.style.animation = 'none';
+      void npcEl.offsetWidth;
+      npcEl.style.animation = 'chatPop 280ms var(--ease-expo)';
+    }
+    if (userEl) {
+      userEl.textContent = scriptMode === 'cyr' ? v.userCyr : v.userLat;
+      userEl.style.animation = 'none';
+      void userEl.offsetWidth;
+      userEl.style.animation = 'chatPop 360ms var(--ease-expo)';
+    }
+    const ms = v.missions[lang] || v.missions.hu;
+    if (m1) m1.textContent = ms[0];
+    if (m2) m2.textContent = ms[1];
+    if (m3) m3.textContent = ms[2];
   }
 
   function applyScript() {
     document.querySelectorAll('[data-lat][data-cyr]').forEach((el) => {
       el.textContent = scriptMode === 'cyr' ? el.getAttribute('data-cyr') : el.getAttribute('data-lat');
     });
-
-    const btn = document.getElementById('script-toggle');
+    const toggle = document.getElementById('script-toggle');
     const lbl = document.getElementById('script-toggle-label');
-    if (btn && lbl) {
-      btn.setAttribute('aria-pressed', scriptMode === 'cyr' ? 'true' : 'false');
-      btn.classList.toggle('is-active', scriptMode === 'cyr');
+    if (toggle && lbl) {
+      toggle.setAttribute('aria-pressed', scriptMode === 'cyr' ? 'true' : 'false');
+      toggle.classList.toggle('is-active', scriptMode === 'cyr');
       lbl.textContent = scriptMode === 'cyr' ? 'Ћирилица ⇄ Latinica' : 'Latinica ⇄ Ћирилица';
     }
-
-    const navWm = document.getElementById('nav-wordmark');
-    const footMon = document.getElementById('footer-monument');
-    if (navWm) navWm.textContent = scriptMode === 'cyr' ? 'СЕРБИО' : 'SERBIO';
-    if (footMon) footMon.textContent = scriptMode === 'cyr' ? 'СЕРБИО' : 'SERBIO';
+    const heroLbl = document.getElementById('hero-audio-label');
+    if (heroLbl) {
+      heroLbl.textContent = scriptMode === 'cyr' ? I18N[lang].heroAudioCyr : I18N[lang].heroAudioLat;
+    }
+    renderVenue(activeVenueIdx);
   }
 
   function applyLang(nextLang) {
@@ -422,29 +670,143 @@
     if (descEl) descEl.setAttribute('content', dict.metaDesc);
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
-      const key = el.getAttribute('data-i18n');
-      if (dict[key]) el.textContent = dict[key];
+      const k = el.getAttribute('data-i18n');
+      if (dict[k]) el.textContent = dict[k];
     });
 
     document.querySelectorAll('[data-i18n-lines]').forEach((el) => {
-      const key = el.getAttribute('data-i18n-lines');
-      const lines = dict[key];
+      const k = el.getAttribute('data-i18n-lines');
+      const lines = dict[k];
       if (!Array.isArray(lines)) return;
-      el.innerHTML = lines
-        .map((line, i) => `<span class="line"><span data-line style="--i:${i}">${line}</span></span>`)
-        .join('');
+      el.innerHTML = lines.map((line) => `<span class="line"><span>${line}</span></span>`).join('');
+    });
+
+    document.querySelectorAll('.localize-screen').forEach((img) => {
+      const nextSrc = img.getAttribute(`data-${nextLang}`) || img.getAttribute('data-hu');
+      if (nextSrc && img.getAttribute('src') !== nextSrc) img.src = nextSrc;
     });
 
     document.querySelectorAll('.lang-btn').forEach((b) => {
-      const active = b.getAttribute('data-lang') === nextLang;
-      b.classList.toggle('is-active', active);
-      b.setAttribute('aria-pressed', active ? 'true' : 'false');
+      const on = b.getAttribute('data-lang') === nextLang;
+      b.classList.toggle('is-active', on);
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
     });
 
-    initInkFill();
+    renderScreen(activeScreenIdx, false);
+    applyScript();
   }
 
-  function initHeroStudio() {
+  function initCarousel() {
+    const track = document.getElementById('regions-track');
+    const viewport = document.getElementById('regions-viewport');
+    const prev = document.getElementById('reel-prev');
+    const next = document.getElementById('reel-next');
+    if (!track || !viewport) return;
+
+    function updateOffset() {
+      const cards = track.querySelectorAll('.region-card');
+      if (!cards.length) return;
+      const cardW = cards[0].getBoundingClientRect().width + 20;
+      const visible = Math.max(1, Math.floor(viewport.getBoundingClientRect().width / cardW));
+      const maxIdx = Math.max(0, cards.length - visible);
+      reelIndex = Math.max(0, Math.min(maxIdx, reelIndex));
+      track.style.transform = `translate3d(${-Math.round(reelIndex * cardW)}px, 0, 0)`;
+    }
+
+    if (prev) prev.addEventListener('click', () => { reelIndex -= 1; updateOffset(); });
+    if (next) next.addEventListener('click', () => { reelIndex += 1; updateOffset(); });
+    window.addEventListener('resize', updateOffset);
+
+    let startX = 0;
+    viewport.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; }, { passive: true });
+    viewport.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - startX;
+      if (Math.abs(dx) > 40) {
+        reelIndex += dx < 0 ? 1 : -1;
+        updateOffset();
+      }
+    }, { passive: true });
+  }
+
+  function initHeroParallax() {
+    const stage = document.getElementById('hero-phones');
+    if (!stage || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    stage.addEventListener('pointermove', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      const r = stage.getBoundingClientRect();
+      const nx = (e.clientX - r.left) / r.width - 0.5;
+      const ny = (e.clientY - r.top) / r.height - 0.5;
+      stage.style.setProperty('--px', `${(nx * 14).toFixed(1)}px`);
+      stage.style.setProperty('--py', `${(ny * 10).toFixed(1)}px`);
+    });
+
+    stage.addEventListener('pointerleave', () => {
+      stage.style.setProperty('--px', '0px');
+      stage.style.setProperty('--py', '0px');
+    });
+
+    // Clicking any of the 3 fanned hero phones swaps/jumps cleanly to that screen in #screens
+    stage.querySelectorAll('[data-hero-swap]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const key = btn.getAttribute('data-hero-swap');
+        const map = { path: 0, word: 1, quiz: 2, speaking: 3, profile: 4 };
+        if (key in map) {
+          renderScreen(map[key], true);
+          const sec = document.getElementById('screens');
+          if (sec) sec.scrollIntoView({ behavior: 'smooth' });
+        }
+      });
+    });
+  }
+
+  function initCounters() {
+    const nums = document.querySelectorAll('.count-num[data-target]');
+    if (!nums.length || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    nums.forEach((el) => {
+      const target = Number(el.getAttribute('data-target') || 0);
+      const suffix = el.getAttribute('data-suffix') || '';
+      const dur = 1100;
+      const t0 = performance.now();
+      const tick = (now) => {
+        const t = Math.min(1, (now - t0) / dur);
+        const eased = 1 - Math.pow(1 - t, 3);
+        const val = Math.round(target * eased);
+        el.textContent = val.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ') + suffix;
+        if (t < 1) requestAnimationFrame(tick);
+      };
+      requestAnimationFrame(tick);
+    });
+  }
+
+  function initReveals() {
+    const els = document.querySelectorAll('[data-reveal]');
+    if (!els.length) return;
+    if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      els.forEach((e) => e.classList.add('is-in'));
+      return;
+    }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.14 });
+    els.forEach((e) => io.observe(e));
+  }
+
+  function init() {
+    initReveals();
+    initHeroParallax();
+    initCarousel();
+    initCounters();
+
+    document.querySelectorAll('.lang-btn').forEach((btn) => {
+      btn.addEventListener('click', () => applyLang(btn.getAttribute('data-lang')));
+    });
+
     const scriptBtn = document.getElementById('script-toggle');
     if (scriptBtn) {
       scriptBtn.addEventListener('click', () => {
@@ -454,278 +816,53 @@
     }
 
     const speedBtn = document.getElementById('speed-toggle');
-    const speedLbl = document.getElementById('speed-toggle-label');
-    if (speedBtn && speedLbl) {
+    if (speedBtn) {
       speedBtn.addEventListener('click', () => {
         playbackRate = playbackRate === 1.0 ? 0.7 : 1.0;
+        speedBtn.textContent = playbackRate === 0.7 ? '0.7×' : '1.0×';
         speedBtn.classList.toggle('is-active', playbackRate === 0.7);
         speedBtn.setAttribute('aria-pressed', playbackRate === 0.7 ? 'true' : 'false');
-        speedLbl.textContent = playbackRate === 0.7 ? '0.7×' : '1.0×';
       });
     }
 
-    const rows = document.querySelectorAll('.phrase-row');
-    rows.forEach((row) => {
-      row.addEventListener('click', () => {
-        activePhraseIdx = Number(row.getAttribute('data-phrase'));
-        rows.forEach((r) => r.classList.remove('is-playing'));
-        row.classList.add('is-playing');
-        const srText = row.querySelector('.phrase-sr')?.textContent || '';
-        setStatus(`${I18N[lang].audioPlaying} ${srText}`);
-        if (PHRASE_AUDIO[activePhraseIdx]) playClip(PHRASE_AUDIO[activePhraseIdx], row);
-      });
-    });
-
-    const quizBox = document.querySelector('.hero-quiz');
-    const quizBranko = document.getElementById('quiz-branko');
-    const quizFeedback = document.getElementById('quiz-feedback');
-    document.querySelectorAll('.quiz-chip').forEach((chip) => {
-      chip.addEventListener('click', () => {
-        const ok = chip.getAttribute('data-correct') === 'true';
-        document.querySelectorAll('.quiz-chip').forEach((c) => c.classList.remove('is-correct', 'is-wrong'));
-        if (ok) {
-          chip.classList.add('is-correct');
-          if (quizBox) quizBox.classList.add('is-celebrating');
-          if (quizBranko) quizBranko.setAttribute('src', 'assets/img/branko_celebrating.png');
-          if (quizFeedback) {
-            quizFeedback.textContent = I18N[lang].quizOk;
-            quizFeedback.style.color = '#6EE7B7';
-          }
-          playClip(QUIZ_OK_AUDIO, null);
-        } else {
-          chip.classList.add('is-wrong');
-          if (quizFeedback) {
-            quizFeedback.textContent = I18N[lang].quizNo;
-            quizFeedback.style.color = '#FDA4AF';
-          }
-        }
-      });
-    });
-  }
-
-  /* Smooth Count-Up Figures for Hero */
-  function initRollingFigures() {
-    const els = [...document.querySelectorAll('[data-count]')];
-    if (!els.length || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const fmt = (n) => n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ' ');
-    const start = performance.now();
-    const duration = 950;
-
-    function tick(now) {
-      const t = Math.min(1, (now - start) / duration);
-      const eased = 1 - Math.pow(1 - t, 3);
-      for (const el of els) {
-        const target = Number(el.getAttribute('data-count')) || 0;
-        const suffix = el.getAttribute('data-suffix') || '';
-        el.textContent = fmt(Math.round(target * eased)) + suffix;
-      }
-      if (t < 1) requestAnimationFrame(tick);
-    }
-    requestAnimationFrame(tick);
-  }
-
-  /* Sideways Pinned Gallery on Desktop (10 Serbian Landscapes, capped <= 2.3 screens) */
-  function initSidewaysGallery() {
-    const root = document.getElementById('regions');
-    const track = document.getElementById('gallery-track');
-    if (!root || !track) return;
-
-    const wide = matchMedia('(min-width: 900px) and (prefers-reduced-motion: no-preference)');
-    let dx = 0;
-    let run = 0;
-    let queued = false;
-
-    const place = () => {
-      queued = false;
-      if (!root.classList.contains('is-pinned') || run <= 0) return;
-      const p = Math.min(1, Math.max(0, -root.getBoundingClientRect().top / run));
-      track.style.transform = `translate3d(${(-p * dx).toFixed(1)}px, 0, 0)`;
-    };
-
-    const measure = () => {
-      if (!wide.matches) {
-        root.classList.remove('is-pinned');
-        root.style.height = '';
-        track.style.transform = '';
-        return;
-      }
-      root.classList.add('is-pinned');
-      track.style.transform = '';
-      dx = track.scrollWidth - track.clientWidth;
-      run = Math.min(dx, Math.round(innerHeight * 1.3));
-      const pin = dx > 0;
-      root.classList.toggle('is-pinned', pin);
-      root.style.height = pin ? `${innerHeight + run}px` : '';
-      place();
-    };
-
-    addEventListener('scroll', () => {
-      if (!queued) {
-        queued = true;
-        requestAnimationFrame(place);
-      }
-    }, { passive: true });
-    addEventListener('resize', measure);
-    addEventListener('load', measure);
-    wide.addEventListener('change', measure);
-    measure();
-  }
-
-  /* Sticky Feature Showcase (Fixed Output Left + Scrolling Chapters Right) */
-  function initStickyShowcase() {
-    const stage = document.getElementById('showcase-stage');
-    const chapters = [...document.querySelectorAll('.chapter-item')];
-    const panes = [...document.querySelectorAll('.stage-pane')];
-    if (!stage || !chapters.length || !panes.length) return;
-
-    const showPane = (idx) => {
-      chapters.forEach((c, i) => c.classList.toggle('is-active', i === idx));
-      panes.forEach((p, i) => p.classList.toggle('is-active', i === idx));
-      stage.setAttribute('data-mode', String(idx));
-    };
-
-    chapters.forEach((ch, idx) => {
-      ch.addEventListener('click', () => showPane(idx));
-      ch.addEventListener('pointerenter', () => showPane(idx));
-    });
-
-    if ('IntersectionObserver' in window) {
-      const io = new IntersectionObserver(
-        (entries) => {
-          for (const e of entries) {
-            if (e.isIntersecting) {
-              const idx = chapters.indexOf(e.target);
-              if (idx >= 0) showPane(idx);
-            }
-          }
-        },
-        { rootMargin: '-40% 0px -40% 0px' }
-      );
-      chapters.forEach((ch) => io.observe(ch));
-    }
-  }
-
-  /* 10 Belgrade AI Venues Interactive Board */
-  function initVenuesBoard() {
-    const rows = document.querySelectorAll('#venues-board .board-row');
-    rows.forEach((row) => {
-      row.addEventListener('click', () => {
-        rows.forEach((r) => r.classList.toggle('is-open', r === row));
-      });
-    });
-  }
-
-  /* Ink-Fill Manifesto Words */
-  function initInkFill() {
-    if (!CSS.supports('animation-timeline: view()') || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    document.querySelectorAll('[data-fill]').forEach((el) => {
-      const words = el.textContent.trim().split(/\s+/);
-      el.textContent = '';
-      words.forEach((word, i) => {
-        const s = document.createElement('span');
-        s.textContent = word;
-        el.append(s, i < words.length - 1 ? ' ' : '');
-      });
-      el.classList.add('is-filling');
-    });
-  }
-
-  /* Scroll Reveals & Masked Lines */
-  function initReveals() {
-    const prefersReduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (prefersReduced || !('IntersectionObserver' in window)) return;
-
-    const lineEls = [...document.querySelectorAll('[data-lines]')];
-    const restore = (el) => {
-      el.textContent = el.dataset.text || el.textContent;
-      el.classList.remove('is-split', 'is-in');
-    };
-    const split = (el) => {
-      const text = el.textContent.trim().replace(/\s+/g, ' ');
-      el.dataset.text = text;
-      el.textContent = '';
-      const words = text.split(' ').map((word) => {
-        const s = document.createElement('span');
-        s.style.display = 'inline-block';
-        s.textContent = word;
-        el.append(s, ' ');
-        return s;
-      });
-      const lines = [];
-      for (const w of words) {
-        const last = lines.at(-1);
-        if (last && Math.abs(last.top - w.offsetTop) < 4) last.words.push(w.textContent);
-        else lines.push({ top: w.offsetTop, words: [w.textContent] });
-      }
-      el.textContent = '';
-      lines.forEach((line, i) => {
-        const mask = document.createElement('span');
-        const inner = document.createElement('span');
-        mask.className = 'line';
-        inner.style.setProperty('--i', String(i));
-        inner.textContent = line.words.join(' ');
-        mask.append(inner);
-        el.append(mask, ' ');
-      });
-      el.classList.add('is-split');
-    };
-
-    const lineObserver = new IntersectionObserver(
-      (entries) => {
-        for (const e of entries) {
-          if (!e.isIntersecting) continue;
-          lineObserver.unobserve(e.target);
-          e.target.classList.add('is-in');
-          const lastSpan = e.target.querySelector('.line:last-of-type > span');
-          if (lastSpan) {
-            lastSpan.addEventListener('transitionend', () => restore(e.target), { once: true });
-          }
-        }
-      },
-      { rootMargin: '0px 0px -10% 0px' }
-    );
-
-    if (document.fonts && document.fonts.ready) {
-      document.fonts.ready.then(() => {
-        lineEls.forEach((el) => {
-          split(el);
-          lineObserver.observe(el);
-        });
+    const heroAudioBtn = document.getElementById('hero-audio-btn');
+    if (heroAudioBtn) {
+      heroAudioBtn.addEventListener('click', () => {
+        playSample('assets/audio/zdravo.mp3', document.getElementById('hero-audio-label'), heroAudioBtn);
       });
     }
 
-    const reveals = document.querySelectorAll('[data-reveal]');
-    const revealObserver = new IntersectionObserver(
-      (entries) => {
-        for (const e of entries) {
-          if (e.isIntersecting) {
-            e.target.classList.add('is-in');
-            revealObserver.unobserve(e.target);
-          }
-        }
-      },
-      { rootMargin: '0px 0px -10% 0px', threshold: 0.08 }
-    );
-    reveals.forEach((el) => revealObserver.observe(el));
-  }
-
-  function initLangSwitcher() {
-    document.querySelectorAll('.lang-btn').forEach((btn) => {
+    document.querySelectorAll('.track-pill[data-audio]').forEach((btn) => {
       btn.addEventListener('click', () => {
-        const next = btn.getAttribute('data-lang');
-        if (next) applyLang(next);
+        playSample(btn.getAttribute('data-audio'), btn.querySelector('.track-text'), btn);
       });
     });
+
+    document.querySelectorAll('#screen-tabs .screen-tab').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const idx = Number(btn.getAttribute('data-screen') || 0);
+        renderScreen(idx, true);
+      });
+    });
+
+    const scrPrev = document.getElementById('screen-prev');
+    const scrNext = document.getElementById('screen-next');
+    if (scrPrev) scrPrev.addEventListener('click', () => renderScreen((activeScreenIdx + SCREENS.length - 1) % SCREENS.length, true));
+    if (scrNext) scrNext.addEventListener('click', () => renderScreen((activeScreenIdx + 1) % SCREENS.length, true));
+
+    document.querySelectorAll('#venues-board .venue-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const idx = Number(chip.getAttribute('data-venue') || 0);
+        renderVenue(idx);
+      });
+    });
+
+    applyLang('hu');
   }
 
-  document.addEventListener('DOMContentLoaded', () => {
-    initLangSwitcher();
-    initHeroStudio();
-    initRollingFigures();
-    initSidewaysGallery();
-    initStickyShowcase();
-    initVenuesBoard();
-    initInkFill();
-    initReveals();
-  });
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
+  }
 })();
